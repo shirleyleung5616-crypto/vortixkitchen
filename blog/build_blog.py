@@ -916,6 +916,30 @@ ARTICLES = [
             ("How do I turn a sample unit into a closing tool instead of a return?", "Test it before it leaves you. Power it on, boil a pot of water, set the display to the buyer's language, and confirm the plug and voltage match the local market. Matching the demo unit to the market turns the sample into the reason the order is signed, not the reason it's returned."),
         ],
     },
+    {
+        "slug": "article-half-bridge-dual",
+        "series": "buying",
+        "cat": "BUYING DECISION",
+        "footer_label": "Half-Bridge Dual Cooker",
+        "image": "Place_this_exact_double_burner_2026-08-26T06-10-06.png",
+        "readtime": "2 min read",
+        "title": "Two Burners, Half the Power? The Half-Bridge Spec Behind Dual Cookers That Sell",
+        "description": "When both hobs run at once, a shared single-circuit dual cooker throttles power and trips. A half-bridge design keeps both burners at full wattage — fewer returns, a premium product.",
+        "excerpt": "A dual cooker that drops to half power when both hobs are on comes back as 'defective.' A half-bridge design runs both burners at full wattage — fewer returns, a product you can sell at a premium.",
+        "related": ["article-product-showcase", "pain-commercial-power", "pain-commercial-vs-home"],
+        "cta_title": "Selling dual cookers?",
+        "cta_text": "Tell us your market and we'll spec a half-bridge dual cooker with independent full power on both hobs — and show you the simultaneous full-power test before you order.",
+        "wa_text": "Hi Vortix Kitchen, I'm sourcing dual cookers. Can you spec a half-bridge model with independent full power on both hobs and share the simultaneous power test?",
+        "mail_subject": "Half-bridge dual cooker spec",
+        "mail_body": "Hi Vortix Kitchen, I'm sourcing a dual cooker. Please advise on a half-bridge design with full power on both burners and the simultaneous power test record.",
+        "body": """<p>A dual cooker that drops to half power when both hobs are on is a return waiting to happen. The buyer fries and boils at once, one burner fades, and the whole unit comes back as "defective."</p>
+<p>That drop comes from a shared single-circuit design. A half-bridge dual cooker gives each hob its own full-power path, so both burners run at rated wattage together — no throttling, no tripping, no "why is it weak" complaint. The half-bridge topology also runs cooler and rides out voltage swings better, which means fewer failures in hot or unstable-voltage markets.</p>
+<p>For an importer that's a dual cooker you can sell at a premium: two real burners, steady heat, fewer returns. Tell us your market and we'll spec a half-bridge model and show you the simultaneous full-power test.</p>""",
+        "faq": [
+            ("What is a half-bridge dual cooker and why does it matter?", "A half-bridge dual cooker uses a half-bridge circuit so each hob has its own full-power path. Both burners can run at rated wattage at the same time instead of sharing one circuit and throttling back. That means steady heat with two pots on, less tripping, and fewer 'weak burner' returns."),
+            ("Are half-bridge dual cookers better for hot or unstable-voltage markets?", "Yes. The half-bridge topology runs cooler and handles voltage swings more gracefully than a shared single-circuit design. For markets with high ambient heat or unstable supply, that translates into fewer field failures and returns — a product you can sell with more confidence."),
+        ],
+    },
 ]
 
 
