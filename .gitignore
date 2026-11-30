@@ -8,3 +8,8 @@ __pycache__/
 # Internal working docs (not part of the public site)
 外链铺设-逐条复制清单.md
 _tmp_*.md
+
+PW.txt
+gsc_token.tmp
+gsc_pages.tmp
+gsc_queries.tmp
