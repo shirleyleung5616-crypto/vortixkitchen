@@ -940,6 +940,30 @@ ARTICLES = [
             ("Are half-bridge dual cookers better for hot or unstable-voltage markets?", "Yes. The half-bridge topology runs cooler and handles voltage swings more gracefully than a shared single-circuit design. For markets with high ambient heat or unstable supply, that translates into fewer field failures and returns — a product you can sell with more confidence."),
         ],
     },
+    {
+        "slug": "article-exclusive-feature-premium",
+        "series": "buying",
+        "cat": "BUYING DECISION",
+        "footer_label": "Exclusive Feature Premium",
+        "image": "scene_stirfry_shrimp.jpg",
+        "readtime": "2 min read",
+        "title": "Same Cooker, Same Price War: How One Exclusive Feature Changes What You Can Charge",
+        "description": "When your catalogue matches every other importer's, the only lever left is price. One exclusive feature — a panel finish, a control layout, a wattage band — gives your buyers a reason to pay more.",
+        "excerpt": "If your cooker is identical to the one three other importers sell, price is the only thing customers compare. One exclusive feature gives you a story they can't copy — and margin they can't erase.",
+        "related": ["pain-oem-brand", "pain-oem-vs-odm", "pain-private-label-mixup"],
+        "cta_title": "Want a cooker nobody else on your shelf has?",
+        "cta_text": "Tell us your market and your retail price target. We'll show you which features we can customise — panel finish, control layout, wattage band, packaging — so your line stands apart instead of competing on price alone.",
+        "wa_text": "Hi Vortix Kitchen, I want a cooker line that stands out from other importers. Which features can you customise for my market (panel, controls, wattage, packaging)?",
+        "mail_subject": "Custom features for a differentiated cooker line",
+        "mail_body": "Hi Vortix Kitchen, I'm building a differentiated cooker line for my market. Please advise which features you can customise — panel finish, control layout, wattage band, packaging — and how that affects MOQ.",
+        "body": """<p>If your cooker is identical to the ones three other importers sell, the only thing a buyer can compare is price — and someone will always quote less. Your margin disappears even when your product is good.</p>
+<p>Every importer gets the same catalogue models. What separates a line that holds its price is one feature a buyer can point to: a panel finish that matches local kitchens, a control layout that fits how your customers cook, a wattage band tuned to local dishes, or packaging that reads as your brand rather than a factory carton. These are small changes on our side, but to your buyer they are the difference between "another cooker" and "the one worth paying more for". That story is what protects your margin — not a lower quote.</p>
+<p>Tell us your market and retail price target. We'll show you which features we can customise so your line stands apart. Reach Vortix on WhatsApp or email.</p>""",
+        "faq": [
+            ("Why does an identical cooker force me into a price war?", "When three importers sell the same model with the same features and packaging, buyers have nothing to compare except price. Someone always quotes less, and margins compress across the board. A feature your competitors can't point to gives the buyer a reason to choose you at your price."),
+            ("What kind of features can actually be customised?", "Common options include the panel finish, the control layout, the wattage band, and the retail packaging. Even small changes give your line a story local buyers can't get elsewhere. Tell us your market and price target and we'll show you what we can adjust and how it affects minimum order quantity."),
+        ],
+    },
 ]
 
 
