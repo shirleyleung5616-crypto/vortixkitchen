@@ -19,8 +19,8 @@ ROOT = os.path.dirname(HERE)
 
 WA_NUMBER = "8613790093901"
 EMAIL = "Shirley20193@163.com"
-DATE_ISO = "2026-10-01"
-DATE_HUMAN = "Oct 1, 2026"
+DATE_ISO = "2026-12-02"
+DATE_HUMAN = "Dec 2, 2026"
 
 # Series order used on the blog index.
 SERIES = [
@@ -962,6 +962,34 @@ ARTICLES = [
         "faq": [
             ("Why does an identical cooker force me into a price war?", "When three importers sell the same model with the same features and packaging, buyers have nothing to compare except price. Someone always quotes less, and margins compress across the board. A feature your competitors can't point to gives the buyer a reason to choose you at your price."),
             ("What kind of features can actually be customised?", "Common options include the panel finish, the control layout, the wattage band, and the retail packaging. Even small changes give your line a story local buyers can't get elsewhere. Tell us your market and price target and we'll show you what we can adjust and how it affects minimum order quantity."),
+        ],
+    },
+    {
+        "slug": "pain-batch-color-drift",
+        "series": "returns",
+        "cat": "RETURNS",
+        "footer_label": "Batch Color Drift",
+        "image": "page5_img1.jpeg",
+        "readtime": "2 min read",
+        "title": "Same Model, Two Colors: Why Buyers Call It Fake Stock",
+        "description": "A panel shade shift between batches makes one SKU look like two products. Seal panel color, logo print and carton to a signed sample before you reorder.",
+        "excerpt": "Same model, two shades, and your retailer rejects the reorder as mixed stock. Seal panel color, logo print and carton to one signed sample before every repeat order.",
+        "related": ["pain-private-label-mixup", "pain-reorder-stockout", "pain-production-scheduling"],
+        "cta_title": "Want every reorder to match your first batch?",
+        "cta_text": "Tell us your market and we'll seal a signed sample for panel shade, logo print and carton, and send a pre-run sample for your approval before every repeat order.",
+        "wa_text": "Hi Vortix Kitchen, I reorder the same model but the new batch shade looks different. Can you seal a signed sample (panel, logo, carton) and send a pre-run sample before each repeat order?",
+        "mail_subject": "Batch color consistency on repeat orders",
+        "mail_body": "Hi Vortix Kitchen, my repeat orders arrive in a different shade and my retailer thinks they are mixed stock. Please advise how you seal a signed sample for panel shade, logo print and carton, and send a pre-run sample for approval.",
+        "body": """<p>Same model, two shades, and your retailer rejects the reorder as mixed or fake stock. The unit works fine — the trust is gone. Seal panel color, logo print and carton to one signed sample, then check a pre-run sample against it before every repeat order.</p>
+<h2>Why does the same model change shade?</h2>
+<p>A reorder is a new run: the panel supplier, print screen or carton stock can shift without anyone flagging a "change." Each unit passes on its own. Side by side on a shelf, two batches look like two products.</p>
+<h2>What does "matching" mean on a repeat order?</h2>
+<p>Not a color name in an email. Sign one sample at first order — panel shade, logo print depth and placement, carton color — and keep a copy both sides. For exact tolerances, treat the signed sample and your quotation as the reference.</p>
+<h2>How do you catch drift before shipping?</h2>
+<p>Before each repeat run, approve a small sample against the sealed one in writing, and photograph both under the same light. "It looks different" becomes a check before production, not a claim after arrival.</p>""",
+        "faq": [
+            ("Is a small shade difference between batches a defect?", "Not usually — a reorder is a new production run and panel or carton stock can shift slightly. The problem is commercial, not technical: two shades on one shelf look like two products, so buyers call it mixed or fake stock. Seal one signed sample to define what 'same' means for your order."),
+            ("How do I make sure my repeat order matches the first?", "Sign one sample at first order covering panel shade, logo print and carton color, and keep a copy on both sides. Before each repeat run, approve a small sample against it in writing. For exact tolerances, treat the signed sample and your quotation as the reference."),
         ],
     },
 ]
