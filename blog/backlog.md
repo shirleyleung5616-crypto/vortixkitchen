@@ -8,7 +8,7 @@
 - **Returns**：pain-dead-on-arrival / pain-cracked-glass / pain-slow-heating
 - **Reliability**：pain-igbt-overheat / pain-dusty-fan / pain-voltage-spike / **pain-cooling-fans** / **pain-insect-proof**
 - **Customs**：pain-wrong-plug / **pain-kazakhstan-eac**（认证类仅保留此 1 篇，其余删除）
-- **Buying**：article-induction-vs-infrared / article-product-showcase / article-cookware-magnetism / article-switch-from-gas / **pain-oem-brand** / ~~pain-safe-payment（已下架删除）~~ / **pain-voltage-frequency** / **pain-moq-container-loading** / **pain-oem-vs-odm** / **pain-production-scheduling** / **pain-spare-parts-pool** / **pain-commercial-vs-home** / **pain-high-altitude** / **pain-commercial-power** / **pain-induction-cookware-myth** / **pain-bom-substitution** / **pain-warranty-math** / **pain-season-timing** / **pain-generator-power** / **pain-cold-climate** / **pain-induction-vs-lpg-cost** / **pain-private-label-mixup** / **pain-radiation-fear** / **pain-reorder-stockout** / **pain-retail-demo-fail**
+- **Buying**：article-induction-vs-infrared / article-product-showcase / article-cookware-magnetism / article-switch-from-gas / **pain-oem-brand** / ~~pain-safe-payment（已下架删除）~~ / **pain-voltage-frequency** / **pain-moq-container-loading** / **pain-oem-vs-odm** / **pain-production-scheduling** / **pain-spare-parts-pool** / **pain-commercial-vs-home** / **pain-high-altitude** / **pain-commercial-power** / **pain-induction-cookware-myth** / **pain-bom-substitution** / **pain-warranty-math** / **pain-season-timing** / **pain-generator-power** / **pain-cold-climate** / **pain-induction-vs-lpg-cost** / **pain-private-label-mixup** / **pain-radiation-fear** / **pain-reorder-stockout** / **pain-retail-demo-fail** / **article-half-bridge-single-vs-dual**（2026-12-03 雪姐指定发布）
 
 ## 待写池（按主题分组；2026-09-05 起每日自动化每天 10:00 取第一个未勾选项上线，一天 1 篇）
 
@@ -68,10 +68,11 @@
 
 ### G. 接手后新增待写池（2026-12-01 WorkBuddy 接手补入；沿用利他/防坑/算账口味，不写说明书、认证、物流责任、贸易条款、渠道谈判，不伤供应商）
 
-- [ ] **同一型号两批货面板色差：终端以为是假货或二手货**（slug 建议：pain-batch-color-drift）
+- [x] ~~同一型号两批货面板色差：终端以为是假货或二手货~~（slug：pain-batch-color-drift）→ **已取消（2026-12-02）：雪姐判定"不写这些废话、未经审核不准发"，此类题材不写**
   - 素材：①钩子=补单时工厂换了面板供应商或批次，浅灰变深灰、LOGO 印刷深浅不一，同一个 SKU 摆在一起像两款货，零售商拒收、买家被投诉"混货"。②客户损失不是机器不能用，而是终端信任和退货率。③可做的动作：首单时把面板颜色、LOGO 印刷、外箱色卡随封样一起签封；补单前先寄一批小样对色，确认再排产。④落点=帮客户把"看起来不一样"这个隐形退货源堵在补单之前，不涉及认证、不涉及物流责任。
-- [ ] **试单到底订多少台：用试销数据反推首单，别拍脑袋**（slug 建议：pain-trial-order-size）
+- [x] ~~试单到底订多少台：用试销数据反推首单，别拍脑袋~~（slug：pain-trial-order-size）→ **已取消（2026-12-03）：雪姐判定"这样的题材没意义"，此类题材不写**
   - 素材：①钩子=新市场第一次进货，订少了断货错过窗口，订多了压仓一年——两种都亏，而且亏法不一样。②算法：先小批量铺 3–5 个零售点，记 4 周周均动销，再按"目标上架日 − 生产 30–45 天 − 海运 30–45 天 − 上架 7 天"倒排，首单量 = 周均动销 × 覆盖周数，补货节奏按周动销而不是仓库满不满。③落点=给进口商一张能直接用的试单测算表，让首单变成可复算的决策，不是赌运气。
+- [x] **半桥单炉 vs 半桥双炉的特点与好处**（已上线：article-half-bridge-single-vs-dual；2026-12-03 雪姐指定题材并审核通过发布，未走自动取用）
 - [ ] **SKU 铺太多反而是成本：多型号小批量的仓储与补货账**（slug 建议：pain-sku-proliferation-cost）
   - 素材：①钩子=为了让客户"选择多"，一次进 8 个型号各 100 台，结果每个型号都慢动销，仓储、盘点、备件、退换全跟着涨，畅销款反而缺货。②算账口径：把每个 SKU 的仓储占位、备件 SKU 数、最低起订量、周转天数摊进单台成本，低动销型号的"选择价值"常常抵不过持有成本。③落点=帮客户做减法：首单聚焦 2–3 个走量型号，把速度做起来再扩 SKU；不谈贸易条款、不谈货损责任。
 - [ ] **随货配件漏一样，整批货被终端退回**（slug 建议：pain-missing-accessories）

@@ -19,8 +19,8 @@ ROOT = os.path.dirname(HERE)
 
 WA_NUMBER = "8613790093901"
 EMAIL = "Shirley20193@163.com"
-DATE_ISO = "2026-10-01"
-DATE_HUMAN = "Oct 1, 2026"
+DATE_ISO = "2026-12-03"
+DATE_HUMAN = "Dec 3, 2026"
 
 # Series order used on the blog index.
 SERIES = [
@@ -962,6 +962,31 @@ ARTICLES = [
         "faq": [
             ("Why does an identical cooker force me into a price war?", "When three importers sell the same model with the same features and packaging, buyers have nothing to compare except price. Someone always quotes less, and margins compress across the board. A feature your competitors can't point to gives the buyer a reason to choose you at your price."),
             ("What kind of features can actually be customised?", "Common options include the panel finish, the control layout, the wattage band, and the retail packaging. Even small changes give your line a story local buyers can't get elsewhere. Tell us your market and price target and we'll show you what we can adjust and how it affects minimum order quantity."),
+        ],
+    },
+    {
+        "slug": "article-half-bridge-single-vs-dual",
+        "series": "buying",
+        "cat": "BUYING DECISION",
+        "footer_label": "Half-Bridge Single vs Dual",
+        "image": "Place_this_exact_double_burner_2026-08-26T06-10-06.png",
+        "readtime": "2 min read",
+        "title": "Half-Bridge Single vs Dual Burner: Which Fits Your Market?",
+        "description": "Half-bridge gives finer heat control and steadier power. See what the single and dual burner versions each do better — and which fits your shelf.",
+        "excerpt": "Half-bridge means a steady simmer and a hard stir-fry without the power dropping. Which burner count suits your customers — one precise hob, or two at full power?",
+        "related": ["article-half-bridge-dual", "article-product-showcase", "pain-commercial-power"],
+        "cta_title": "Which half-bridge cooker fits your market?",
+        "cta_text": "Tell us your market, how your customers cook, and your retail price band. We'll advise a half-bridge single or dual model, and share the power and stability test results so you can decide from data.",
+        "wa_text": "Hi Vortix Kitchen, I'm comparing half-bridge single and dual burner induction cookers. Which model suits my market, and can you share the power test results?",
+        "mail_subject": "Half-bridge single vs dual burner — which for my market?",
+        "mail_body": "Hi Vortix Kitchen, I'm choosing between a half-bridge single-burner and dual-burner induction cooker for my market. Please advise which suits my customers and share the power and stability test results, along with the rated wattage of each model.",
+        "body": """<p>A half-bridge circuit is what lets a cooker hold a steady low simmer or run a high-power stir-fry without the power collapsing mid-cook. Cheaper single-circuit models can only pulse their way to a low heat; a half-bridge adjusts power linearly, so the pan keeps an even temperature — useful for sauces, keeping food warm, and dishes that need a real simmer.</p>
+<p>A half-bridge single burner puts that control into one hob. It suits a customer who cooks one pot at a time but wants precise heat, from a gentle simmer to a hard stir-fry. Built-in over-temperature and over-voltage protection make it a straightforward model to sell and support.</p>
+<p>A half-bridge dual burner gives two hobs that both run at rated power at once — neither shares a limited circuit. For a buyer who fries and boils together, that means no "second burner is weak" complaint and fewer returns. It costs more, but it is a genuine two-burner cooker.</p>
+<p>Tell us how your customers cook and your price band. We'll advise which half-bridge model fits and show you the power test before you order.</p>""",
+        "faq": [
+            ("What does a half-bridge circuit actually change for the user?", "It gives linear power control instead of on-off pulsing. That means the cooker can hold a low, steady heat for simmering or keeping food warm, and it can deliver high power for stir-frying without the output dropping. There are also hardware protections for over-temperature, over-voltage and over-current, which help the unit last longer in markets with unstable supply."),
+            ("Should I stock the single or the dual burner?", "It depends on how your customers cook. A single burner suits one-pot cooking where precise heat matters. A dual burner suits buyers who regularly use two pots at once and need both at full power — restaurants and larger households. Many importers start with the single for volume and add the dual as a higher-margin option. Ask us for the actual power rating of each model before you commit; we'll give it in the quotation."),
         ],
     },
 ]
