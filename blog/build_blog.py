@@ -19,8 +19,8 @@ ROOT = os.path.dirname(HERE)
 
 WA_NUMBER = "8613790093901"
 EMAIL = "Shirley20193@163.com"
-DATE_ISO = "2026-12-03"
-DATE_HUMAN = "Dec 3, 2026"
+DATE_ISO = "2026-12-04"
+DATE_HUMAN = "Dec 4, 2026"
 
 # Series order used on the blog index.
 SERIES = [
@@ -987,6 +987,32 @@ ARTICLES = [
         "faq": [
             ("What does a half-bridge circuit actually change for the user?", "It gives linear power control instead of on-off pulsing. That means the cooker can hold a low, steady heat for simmering or keeping food warm, and it can deliver high power for stir-frying without the output dropping. There are also hardware protections for over-temperature, over-voltage and over-current, which help the unit last longer in markets with unstable supply."),
             ("Should I stock the single or the dual burner?", "It depends on how your customers cook. A single burner suits one-pot cooking where precise heat matters. A dual burner suits buyers who regularly use two pots at once and need both at full power — restaurants and larger households. Many importers start with the single for volume and add the dual as a higher-margin option. Ask us for the actual power rating of each model before you commit; we'll give it in the quotation."),
+        ],
+    },
+    {
+        "slug": "article-market-fit-stocking",
+        "series": "buying",
+        "cat": "BUYING DECISION",
+        "footer_label": "Stock by Market",
+        "image": "Place_this_exact_double_burner_2026-08-26T06-10-06.png",
+        "readtime": "2 min read",
+        "title": "Stock the Cookers Your Market Buys: A 4-Region Guide",
+        "description": "Central Asia, Russia, Southeast Asia, Africa — each rewards a different cooker mix. Match your stock to how customers cook and sales follow.",
+        "excerpt": "The fastest-moving range isn't the biggest catalogue — it's the one matched to how a market cooks and shops. Here's how to think about your mix across four regions.",
+        "related": ["article-induction-vs-infrared", "pain-commercial-vs-home", "pain-high-altitude"],
+        "cta_title": "Want a cooker mix built around your market?",
+        "cta_text": "Tell us your market, how your customers cook, and your retail price band. We'll suggest a starting model mix, share the specs, and adjust it with you as sell-through comes in.",
+        "wa_text": "Hi Vortix Kitchen, I'm planning my cooker range for [market]. Can you suggest a starting mix of models that fits how my customers cook?",
+        "mail_subject": "Starter model mix for my market",
+        "mail_body": "Hi Vortix Kitchen, I'm building a cooker range for [market]. Please suggest a starting mix of models suited to how my customers cook, with the specs behind each.",
+        "body": """<p>The importers who move the most units rarely carry the most models. They carry the right ones — a mix chosen around how their market cooks and buys. Stock picked from a catalogue looks neutral; stock picked around a market gives every unit a reason to sell.</p>
+<p><strong>Central Asia and Russia</strong> reward family-scale cooking and long winters. Buyers value power and durability, and in colder regions a steady low heat for slow dishes. A strong single burner plus a dual burner for larger households covers everyday meals and gatherings — and gives your buyers two price points.</p>
+<p><strong>Southeast Asia</strong> is quick, high-heat stir-frying in compact kitchens. A responsive induction burner that heats fast and cleans easily fits apartments and small restaurants. Faster turnover brings repeat buyers and earns shelf space.</p>
+<p><strong>Africa</strong> mixes home kitchens with busy foodservice. Commercial-grade durability and models that handle variable supply keep sellers coming back. A home line plus a commercial line serves both without over-committing.</p>
+<p>Tell us your market and how your customers cook. We'll suggest a starting mix, share the specs, and adjust it as sell-through shows what works. Reach Vortix on WhatsApp or email.</p>""",
+        "faq": [
+            ("How many models should I start with in a new market?", "Start with two or three that match how your customers cook, then expand as sell-through shows what moves. A focused range keeps your capital in the models that actually sell and gives your buyers a clear story — not a catalogue they have to decode."),
+            ("Can you help me choose a mix for my specific market?", "Yes. Tell us the country, how your customers cook, and your price band. We'll suggest a starting combination of single, dual and commercial models, explain the specs behind each, and refine it with you as your first orders come through."),
         ],
     },
 ]
