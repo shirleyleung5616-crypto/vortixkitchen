@@ -19,8 +19,8 @@ ROOT = os.path.dirname(HERE)
 
 WA_NUMBER = "8613790093901"
 EMAIL = "Shirley20193@163.com"
-DATE_ISO = "2026-12-04"
-DATE_HUMAN = "Dec 4, 2026"
+DATE_ISO = "2026-12-07"
+DATE_HUMAN = "Dec 7, 2026"
 
 # Series order used on the blog index.
 SERIES = [
@@ -1013,6 +1013,31 @@ ARTICLES = [
         "faq": [
             ("How many models should I start with in a new market?", "Start with two or three that match how your customers cook, then expand as sell-through shows what moves. A focused range keeps your capital in the models that actually sell and gives your buyers a clear story — not a catalogue they have to decode."),
             ("Can you help me choose a mix for my specific market?", "Yes. Tell us the country, how your customers cook, and your price band. We'll suggest a starting combination of single, dual and commercial models, explain the specs behind each, and refine it with you as your first orders come through."),
+        ],
+    },
+    {
+        "slug": "article-retail-packaging-sell",
+        "series": "buying",
+        "cat": "BUYING DECISION",
+        "footer_label": "Retail Packaging",
+        "image": "page1_img2.jpeg",
+        "readtime": "2 min read",
+        "title": "Retail Packaging That Makes Your Cookers Sell Faster",
+        "description": "Your cooker is judged on the shelf before it's switched on. See how the right packaging helps your range get picked up — and how we help build it.",
+        "excerpt": "On a crowded shelf, the package speaks before the product does. A clear, local-language box helps a buyer understand your cooker in seconds — and helps your range move faster.",
+        "related": ["article-product-showcase", "pain-private-label-mixup", "pain-oem-brand"],
+        "cta_title": "Want packaging that helps your cookers sell themselves?",
+        "cta_text": "Tell us your market, your price band and how your customers shop. We'll suggest a packaging approach — artwork, local-language copy, spec labels — that makes your line easier to list and faster to sell.",
+        "wa_text": "Hi Vortix Kitchen, I'm building a cooker line for [market]. Can you help with retail packaging — artwork, local-language copy and spec labels — that helps my stock sell on the shelf?",
+        "mail_subject": "Retail packaging for my cooker line",
+        "mail_body": "Hi Vortix Kitchen, I'm planning a cooker range for [market]. Please suggest a retail packaging approach — artwork, local-language copy, feature callouts and spec labels — that will help my stock sell on the shelf.",
+        "body": """<p>On a retail shelf, shoppers decide in seconds which box to pick up. If the packaging speaks the local language, shows the model and its key benefit clearly, and looks at home in that market, your cooker starts the sale before anyone opens the box.</p>
+<p>For a retailer, a range that presents well earns better shelf space and turns over faster. That means more reorders from your buyers — the kind of sell-through that grows an account rather than filling a warehouse.</p>
+<p>This is where we help. Tell us your market and price band, and we'll work with you on carton artwork, local-language copy, panel printing, barcodes and the spec details your buyers need to list the product. Practical changes that make your line easier to put on a shelf and easier to sell.</p>
+<p>Reach Vortix on WhatsApp or email — let's build packaging that fits your market.</p>""",
+        "faq": [
+            ("What can actually be customised on the packaging?", "Quite a lot — the carton artwork and colour scheme, your logo, local-language copy, the feature callouts, barcodes and the specification labels your market expects. Tell us the country and your price band and we'll show you what we can adjust and how it interacts with order quantity."),
+            ("Does custom packaging work for a first order, or only for big runs?", "We'll work with you at the quantity that makes sense for your market. Tell us where you're starting and where you want the line to go, and we'll suggest a packaging approach that fits your first order and can grow with your reorders."),
         ],
     },
 ]

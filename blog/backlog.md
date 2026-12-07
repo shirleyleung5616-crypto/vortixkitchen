@@ -8,7 +8,7 @@
 - **Returns**：pain-dead-on-arrival / pain-cracked-glass / pain-slow-heating
 - **Reliability**：pain-igbt-overheat / pain-dusty-fan / pain-voltage-spike / **pain-cooling-fans** / **pain-insect-proof**
 - **Customs**：pain-wrong-plug / **pain-kazakhstan-eac**（认证类仅保留此 1 篇，其余删除）
-- **Buying**：article-induction-vs-infrared / article-product-showcase / article-cookware-magnetism / article-switch-from-gas / **pain-oem-brand** / ~~pain-safe-payment（已下架删除）~~ / **pain-voltage-frequency** / **pain-moq-container-loading** / **pain-oem-vs-odm** / **pain-production-scheduling** / **pain-spare-parts-pool** / **pain-commercial-vs-home** / **pain-high-altitude** / **pain-commercial-power** / **pain-induction-cookware-myth** / **pain-bom-substitution** / **pain-warranty-math** / **pain-season-timing** / **pain-generator-power** / **pain-cold-climate** / **pain-induction-vs-lpg-cost** / **pain-private-label-mixup** / **pain-radiation-fear** / **pain-reorder-stockout** / **pain-retail-demo-fail** / **article-half-bridge-single-vs-dual**（2026-12-03 雪姐指定发布） / **article-market-fit-stocking**（2026-12-04 雪姐指定方向发布）
+- **Buying**：article-induction-vs-infrared / article-product-showcase / article-cookware-magnetism / article-switch-from-gas / **pain-oem-brand** / ~~pain-safe-payment（已下架删除）~~ / **pain-voltage-frequency** / **pain-moq-container-loading** / **pain-oem-vs-odm** / **pain-production-scheduling** / **pain-spare-parts-pool** / **pain-commercial-vs-home** / **pain-high-altitude** / **pain-commercial-power** / **pain-induction-cookware-myth** / **pain-bom-substitution** / **pain-warranty-math** / **pain-season-timing** / **pain-generator-power** / **pain-cold-climate** / **pain-induction-vs-lpg-cost** / **pain-private-label-mixup** / **pain-radiation-fear** / **pain-reorder-stockout** / **pain-retail-demo-fail** / **article-half-bridge-single-vs-dual**（2026-12-03 雪姐指定发布） / **article-market-fit-stocking**（2026-12-04 雪姐指定方向发布） / **article-retail-packaging-sell**（2026-12-07 雪姐从待审草稿中批准发布）
 
 ## 待写池（按主题分组；2026-09-05 起每日自动化每天 10:00 取第一个未勾选项上线，一天 1 篇）
 
@@ -74,7 +74,8 @@
   - 素材：①钩子=新市场第一次进货，订少了断货错过窗口，订多了压仓一年——两种都亏，而且亏法不一样。②算法：先小批量铺 3–5 个零售点，记 4 周周均动销，再按"目标上架日 − 生产 30–45 天 − 海运 30–45 天 − 上架 7 天"倒排，首单量 = 周均动销 × 覆盖周数，补货节奏按周动销而不是仓库满不满。③落点=给进口商一张能直接用的试单测算表，让首单变成可复算的决策，不是赌运气。
 - [x] **半桥单炉 vs 半桥双炉的特点与好处**（已上线：article-half-bridge-single-vs-dual；2026-12-03 雪姐指定题材并审核通过发布，未走自动取用）
 - [x] **按市场配货：四个区域该选哪款炉子卖得更快**（已上线：article-market-fit-stocking；2026-12-04 雪姐认可"站卖家一边、帮客户按市场选对货卖得更快"方向、审核通过发布，未走自动取用）
-- [ ] **SKU 铺太多反而是成本：多型号小批量的仓储与补货账**（slug 建议：pain-sku-proliferation-cost）
+- [x] **零售包装如何让炉子在货架上自己卖起来**（已上线：article-retail-packaging-sell；2026-12-07 雪姐从待审草稿中批准发布，未走自动取用）
+- [x] ~~SKU 铺太多反而是成本：多型号小批量的仓储与补货账~~（slug 建议：pain-sku-proliferation-cost）——⛔ **雪姐 2026-12-07 判定删除：算账/方法论类题材，12-03 已判没意义，草稿已删，不写。**
   - 素材：①钩子=为了让客户"选择多"，一次进 8 个型号各 100 台，结果每个型号都慢动销，仓储、盘点、备件、退换全跟着涨，畅销款反而缺货。②算账口径：把每个 SKU 的仓储占位、备件 SKU 数、最低起订量、周转天数摊进单台成本，低动销型号的"选择价值"常常抵不过持有成本。③落点=帮客户做减法：首单聚焦 2–3 个走量型号，把速度做起来再扩 SKU；不谈贸易条款、不谈货损责任。
 - [x] ~~随货配件漏一样，整批货被终端退回~~（slug 建议：pain-missing-accessories）——⛔ **雪姐 2026-12-04 判定取消：利他不得伤商家自身利益。** 此题材标题即自曝"我家货缺件、会被退柜"，还教客户逐箱核对/索赔，等于教客户防我方、把退货与信誉风险揽到自家头上，违反铁律二，不写。
   - 素材（存档，勿用）：①钩子=机器没问题，但当地语言的操作卡、配套锅具、安装件少了一样，零售商没法直接上架卖，整批退回来——损失全在"最后 1%"的配套上。②根因是采购只核对主机型号，没把随货件清单当成交付项。③动作：首单前把"主机 + 随货件 + 本地语言资料"列成一张清单随封样确认，出货前按清单逐箱核对。④落点=帮客户把整柜货变成可直接上架的商品，不是教使用者怎么操作机器。
