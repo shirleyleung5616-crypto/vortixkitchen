@@ -19,8 +19,8 @@ ROOT = os.path.dirname(HERE)
 
 WA_NUMBER = "8613790093901"
 EMAIL = "Shirley20193@163.com"
-DATE_ISO = "2026-12-07"
-DATE_HUMAN = "Dec 7, 2026"
+DATE_ISO = "2026-12-08"
+DATE_HUMAN = "Dec 8, 2026"
 
 # Series order used on the blog index.
 SERIES = [
@@ -1038,6 +1038,32 @@ ARTICLES = [
         "faq": [
             ("What can actually be customised on the packaging?", "Quite a lot — the carton artwork and colour scheme, your logo, local-language copy, the feature callouts, barcodes and the specification labels your market expects. Tell us the country and your price band and we'll show you what we can adjust and how it interacts with order quantity."),
             ("Does custom packaging work for a first order, or only for big runs?", "We'll work with you at the quantity that makes sense for your market. Tell us where you're starting and where you want the line to go, and we'll suggest a packaging approach that fits your first order and can grow with your reorders."),
+        ],
+    },
+    {
+        "slug": "article-half-bridge-circuit-explained",
+        "series": "buying",
+        "cat": "BUYING DECISION",
+        "footer_label": "Half-Bridge Circuit",
+        "image": "Place_this_exact_double_burner_2026-08-26T06-10-06.png",
+        "readtime": "2 min read",
+        "title": "How a Half-Bridge Circuit Works — And Why It Matters",
+        "description": "Two IGBTs, an LC resonant tank, and frequency control: the circuit behind steady low-power simmer and dual burners at full output.",
+        "excerpt": "\"Half-bridge\" is a circuit topology, not a marketing label. It's what lets a cooker hold a steady low simmer and keep both burners at full output.",
+        "related": ["article-half-bridge-dual", "article-half-bridge-single-vs-dual", "pain-igbt-overheat"],
+        "cta_title": "Want the circuit spec behind the cooker you're importing?",
+        "cta_text": "Tell us your market and how your customers cook. We'll recommend a half-bridge single or dual model and share the circuit spec and power-test results so you can judge on engineering, not on a catalogue line.",
+        "wa_text": "Hi Vortix Kitchen, I'm sourcing induction cookers and want to understand the half-bridge circuit behind the model. Can you share the topology spec and power-test data for your single and dual burner models?",
+        "mail_subject": "Half-bridge circuit spec and power test",
+        "mail_body": "Hi Vortix Kitchen, please share the half-bridge circuit specification and power-test results for your single and dual burner induction cookers, including the input-voltage range and protection features, so I can evaluate the models for my market.",
+        "body": """<p>"Half-bridge" is a circuit topology, not a marketing label. Mains AC is rectified to DC, then an LC resonant tank turns it into a 20–50 kHz coil current. Two IGBTs take turns on the positive and negative half-cycles, producing a clean high-frequency waveform. Power is set by shifting the switching frequency — nearer resonance means more heat.</p>
+<h2>Why low heat stays steady</h2>
+<p>A single-switch cooker reaches low power by pulsing — on, off, on, off — so a simmer is really bursts. A half-bridge adjusts power continuously, holding an even temperature at a low setting. That keeps sauces from splitting and warmed dishes from cycling hot and cold.</p>
+<h2>Why dual burners and tough markets use it</h2>
+<p>Resonant half-bridge is the standard topology for multi-hob units: it supports high output and continuous low output without the power collapse of a shared circuit. Each IGBT blocks a lower reverse voltage and switches more gently, so it runs cooler and tolerates voltage swings — useful in hot kitchens and on unstable supply. Ask us for the spec behind the model you're considering and we'll share the figures.</p>""",
+        "faq": [
+            ("Is half-bridge just a marketing term, or a real circuit difference?", "A real difference. It's a two-IGBT LC resonant topology instead of a single-switch quasi-resonant one. The practical results are continuous low-power heating rather than on-off pulsing, higher achievable output, and lower voltage stress on the switching devices — all of which affect how the cooker behaves in daily use."),
+            ("Does a half-bridge cooker handle unstable voltage better?", "Generally yes. The topology runs the switching devices at lower reverse voltage and with gentler switching than a single-switch design, so it tolerates supply variation more gracefully. Ask us for the actual input-voltage range and protection spec of the model you're considering — we'll give the figures from the spec sheet, not a catalogue claim."),
         ],
     },
 ]
