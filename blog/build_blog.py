@@ -19,8 +19,8 @@ ROOT = os.path.dirname(HERE)
 
 WA_NUMBER = "8613790093901"
 EMAIL = "Shirley20193@163.com"
-DATE_ISO = "2026-12-08"
-DATE_HUMAN = "Dec 8, 2026"
+DATE_ISO = "2026-12-10"
+DATE_HUMAN = "Dec 10, 2026"
 
 # Series order used on the blog index.
 SERIES = [
@@ -1064,6 +1064,33 @@ ARTICLES = [
         "faq": [
             ("Is half-bridge just a marketing term, or a real circuit difference?", "A real difference. It's a two-IGBT LC resonant topology instead of a single-switch quasi-resonant one. The practical results are continuous low-power heating rather than on-off pulsing, higher achievable output, and lower voltage stress on the switching devices — all of which affect how the cooker behaves in daily use."),
             ("Does a half-bridge cooker handle unstable voltage better?", "Generally yes. The topology runs the switching devices at lower reverse voltage and with gentler switching than a single-switch design, so it tolerates supply variation more gracefully. Ask us for the actual input-voltage range and protection spec of the model you're considering — we'll give the figures from the spec sheet, not a catalogue claim."),
+        ],
+    },
+    {
+        "slug": "pain-pan-fit",
+        "series": "buying",
+        "cat": "BUYING DECISION",
+        "footer_label": "Pan Fit",
+        "image": "page6_img2.jpeg",
+        "readtime": "2 min read",
+        "title": "Induction Cooker Pan Fit: Size the Hob to Your Market's Pans",
+        "description": "Buyers cook on 32–40 cm woks and round-bottom pots. Match hob diameter and cooktop type to local pans before you order — and test a sample pan.",
+        "excerpt": "A wok larger than the heating circle heats unevenly. Match hob diameter and cooktop type to the pans your market actually cooks with, so the stock fits the kitchen on day one.",
+        "related": ["article-cookware-magnetism", "pain-commercial-power", "article-induction-vs-infrared"],
+        "cta_title": "Which pan does your market cook with?",
+        "cta_text": "Send us the typical wok or pot base you sell into, and we will confirm the hob diameter, cooktop type and sample before you commit.",
+        "wa_text": "Hi Vortix Kitchen, my market cooks with [wok / karahi / flat pots, base approx. XX cm]. Can you confirm the right hob diameter and cooktop type, and send a sample to test with a local pan?",
+        "mail_subject": "Hob size and cooktop type for my market's pans",
+        "mail_body": "Hi Vortix Kitchen, I import cookers for [market], where customers mostly use [pan type, base diameter]. Please confirm the matching hob diameter and whether induction or infrared fits better, and send a sample so I can test it with a local pan.",
+        "body": """<p>A wok larger than the heating circle heats unevenly, and nothing on the label warns you. Induction heats only the metal sitting inside the coil circle. A 38 cm wok on a small hob leaves its outer ring cold: the centre boils while the edge lags, and the pan rocks on the plate. Buyers blame the cooker. The mismatch was decided at the spec sheet.</p>
+<h2>Which cooktop fits your market's cookware?</h2>
+<p>Check what your customers lift onto the stove. Flat-base woks, stockpots and griddles suit induction when the base is magnetic and covers most of the circle. Round-bottom karahi and curved pans never sit flat, so infrared ceramic is the safer line — it takes all cookware types.</p>
+<h2>What should you confirm before the container?</h2>
+<p>Ask for the hob diameter and pan support of each model, then test one local pan on the sample. Our range runs 1800W to 5000W, with OEM orders free to adjust panel, body colour and function settings. MOQ starts at 100 units; custom orders ship in 30–45 days including sampling. Tell us your typical pan base and we'll confirm the match before you order.</p>""",
+        "faq": [
+            ("Will a large wok work on a small hob?", "It will heat, but only inside the circle — the rim stays cool and the pan rocks. Match the hob to the base you see in local kitchens, or move that market to infrared."),
+            ("Do I need different models for different markets?", "Often yes. Flat-base cookware markets can run induction; round-bottom cookware markets sell better on infrared. Both can share one body and panel design."),
+            ("Can the heating zone be specified?", "Tell us the typical pan base in your market and we will confirm the matching hob diameter and pan support on the sample and the quote."),
         ],
     },
 ]
