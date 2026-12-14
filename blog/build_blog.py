@@ -19,8 +19,8 @@ ROOT = os.path.dirname(HERE)
 
 WA_NUMBER = "8613790093901"
 EMAIL = "Shirley20193@163.com"
-DATE_ISO = "2026-12-10"
-DATE_HUMAN = "Dec 10, 2026"
+DATE_ISO = "2026-12-14"
+DATE_HUMAN = "Dec 14, 2026"
 
 # Series order used on the blog index.
 SERIES = [
@@ -1091,6 +1091,35 @@ ARTICLES = [
             ("Will a large wok work on a small hob?", "It will heat, but only inside the circle — the rim stays cool and the pan rocks. Match the hob to the base you see in local kitchens, or move that market to infrared."),
             ("Do I need different models for different markets?", "Often yes. Flat-base cookware markets can run induction; round-bottom cookware markets sell better on infrared. Both can share one body and panel design."),
             ("Can the heating zone be specified?", "Tell us the typical pan base in your market and we will confirm the matching hob diameter and pan support on the sample and the quote."),
+        ],
+    },
+    {
+        "slug": "article-built-in-vs-countertop",
+        "series": "buying",
+        "cat": "BUYING DECISION",
+        "footer_label": "Built-In vs Countertop",
+        "image": "page9_img2.jpeg",
+        "readtime": "2 min read",
+        "title": "Built-In Induction Cooktop or Countertop: Which Sells?",
+        "description": "Built-in induction cooktops sell where kitchens are rebuilt; countertop models sell everywhere else. Check which one fits your market before you order.",
+        "excerpt": "A built-in hob sells fast in new kitchens but sits in the warehouse where renters cook. Read the market's installation habits before you commit a container to the wrong format.",
+        "related": ["article-market-fit-stocking", "pain-pan-fit", "article-induction-vs-infrared"],
+        "cta_title": "Order the format your market can install",
+        "cta_text": "Tell us your market and how kitchens are built there — we will confirm built-in or countertop, cut-out size and lead time.",
+        "wa_text": "Hi Vortix Kitchen, I'm importing induction cookers for [market]. Should I take built-in twin burners or countertop models, and what cut-out size do you recommend?",
+        "mail_subject": "Built-in vs countertop induction cookers for my market",
+        "mail_body": "Hi Vortix Kitchen, my market is [market] and kitchens there are mostly [new builds / older rentals]. Please advise built-in twin burner or countertop models, plus cut-out size, MOQ and lead time.",
+        "body": """<p>A built-in cooktop sells fast in new kitchens and sits in the warehouse where renters cook. The format, not the cooker, decides which one moves. This guide shows importers how to read a market's installation habits before committing a container to the wrong model.</p>
+<h2>Why do built-in cooktops stall in some markets?</h2>
+<p>A container of built-in cooktops can sit untouched while countertop units keep selling. The hob is fine; the market cannot install it. Old tile or steel counters need cutting, landlords forbid it, and street cooks carry their cooker to the pitch instead.</p>
+<h2>How do you read a market before you order?</h2>
+<p>Count how much housing is being rebuilt or newly fitted — that is where built-in goes. Then ask who cuts the counter: a cabinet maker, a stone shop or the buyer himself. Where renters move often, a portable or countertop model wins. Our twin built-in has two independent zones and separate touch controls; our countertop and ultra-slim ranges need no cut-out at all.</p>
+<h2>What should you lock before production?</h2>
+<p>Fix the format first, then the cut-out size and the drawing that ships with each unit. Set the manual language and carton copy at the same time. Size and panel changes sit inside OEM scope, MOQ starts at 100 units per model, and sampling takes 7–10 days — so the cut-out is confirmed before the counter is cut. Confirm final lead time on your quotation.</p>""",
+        "faq": [
+            ("Can one container carry both built-in and countertop models?", "Yes. Each model starts at 100 units, so a single container can be split across formats — confirm the mix on your quotation."),
+            ("What do I need before the counter is cut?", "The confirmed cut-out size and the cut-out drawing. Size modification is part of OEM scope, so lock it before cabinet or stone work begins."),
+            ("How long does a custom order take?", "Sampling runs 7–10 days; production lead time is confirmed on your quotation."),
         ],
     },
 ]
