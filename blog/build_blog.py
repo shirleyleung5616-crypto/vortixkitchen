@@ -19,8 +19,8 @@ ROOT = os.path.dirname(HERE)
 
 WA_NUMBER = "8613790093901"
 EMAIL = "Shirley20193@163.com"
-DATE_ISO = "2026-12-14"
-DATE_HUMAN = "Dec 14, 2026"
+DATE_ISO = "2026-12-15"
+DATE_HUMAN = "Dec 15, 2026"
 
 # Series order used on the blog index.
 SERIES = [
@@ -1120,6 +1120,35 @@ ARTICLES = [
             ("Can one container carry both built-in and countertop models?", "Yes. Each model starts at 100 units, so a single container can be split across formats — confirm the mix on your quotation."),
             ("What do I need before the counter is cut?", "The confirmed cut-out size and the cut-out drawing. Size modification is part of OEM scope, so lock it before cabinet or stone work begins."),
             ("How long does a custom order take?", "Sampling runs 7–10 days; production lead time is confirmed on your quotation."),
+        ],
+    },
+    {
+        "slug": "article-control-panel-market",
+        "series": "buying",
+        "cat": "BUYING DECISION",
+        "footer_label": "Control Panel",
+        "image": "scene_kettle_pour.jpg",
+        "readtime": "2 min read",
+        "title": "Induction Cooker Controls: Touch or Knob for Your Market?",
+        "description": "Wet hands, oil and gloves can make a touch panel feel broken. Match knob or touch controls to your market before the carton is printed. Get a quote.",
+        "excerpt": "The control panel decides whether a cooker feels reliable on day one. Match touch or knob to how your buyers cook, so you order the version they will actually reorder.",
+        "related": ["article-market-fit-stocking", "article-retail-packaging-sell", "pain-pan-fit"],
+        "cta_title": "Order the control your buyers can actually use",
+        "cta_text": "Tell us your market, your end buyers and how they cook — we will confirm the control type, panel printing and lead time for your order.",
+        "wa_text": "Hi Vortix Kitchen, I'm importing induction cookers for [market]. Should I take touch or knob controls for [home / stall / catering] buyers, and what is the lead time?",
+        "mail_subject": "Control panel options for my induction cooker order",
+        "mail_body": "Hi Vortix Kitchen, please advise on touch vs knob controls for [market] and [end use], plus panel printing options, MOQ and lead time.",
+        "body": """<p>The control panel decides whether a cooker feels reliable on day one. This guide shows importers when touch suits a market and when a knob sells better, so you order the version end buyers will actually reorder.</p>
+<h2>Why does the control panel decide repeat orders?</h2>
+<p>A buyer who cannot switch a hob on with wet or oily hands does not blame the panel — they call the cooker faulty and tell the next customer. It happens in street stalls, catering kitchens and cold markets where staff cook in gloves. The cooker is fine; the control type was wrong for that kitchen.</p>
+<h2>Which market suits touch, and which suits a knob?</h2>
+<p>Touch suits clean home kitchens: a flat glass surface wipes down in seconds, and child lock keeps small hands out. A knob suits stalls, outdoor cooking and staff wearing gloves, where one turn beats three taps. Our range runs 1800 W to 5000 W across home and commercial models, so the same cooking platform can ship with either control.</p>
+<h2>What should you fix before the carton is printed?</h2>
+<p>Decide the control type first, then the icons and the language printed beside them. Local-language labels with symbols cut support calls. Set the child-lock position with the buyer. Function settings, logo, packaging and body colour are all customisable, and custom orders run 30–45 days including sampling — so lock the panel before production, not after.</p>""",
+        "faq": [
+            ("Can I order the same model with a knob instead of touch?", "Yes. Function settings and control layout are part of OEM customisation — confirm the exact configuration on the quote."),
+            ("Which control suits a street-food or catering buyer?", "A knob is easier with gloves or oily hands; touch is easier to wipe clean in a home kitchen. Tell us the end use and we will recommend the build."),
+            ("What is the MOQ for a custom panel?", "MOQ starts from 100 units for standard models; confirm the custom configuration with us."),
         ],
     },
 ]
