@@ -19,8 +19,8 @@ ROOT = os.path.dirname(HERE)
 
 WA_NUMBER = "8613790093901"
 EMAIL = "Shirley20193@163.com"
-DATE_ISO = "2026-12-15"
-DATE_HUMAN = "Dec 15, 2026"
+DATE_ISO = "2026-12-16"
+DATE_HUMAN = "Dec 16, 2026"
 
 # Series order used on the blog index.
 SERIES = [
@@ -1149,6 +1149,35 @@ ARTICLES = [
             ("Can I order the same model with a knob instead of touch?", "Yes. Function settings and control layout are part of OEM customisation — confirm the exact configuration on the quote."),
             ("Which control suits a street-food or catering buyer?", "A knob is easier with gloves or oily hands; touch is easier to wipe clean in a home kitchen. Tell us the end use and we will recommend the build."),
             ("What is the MOQ for a custom panel?", "MOQ starts from 100 units for standard models; confirm the custom configuration with us."),
+        ],
+    },
+    {
+        "slug": "article-portable-induction-range",
+        "series": "buying",
+        "cat": "BUYING DECISION",
+        "footer_label": "Portable Range",
+        "image": "scene_kettle_breakfast.jpg",
+        "readtime": "2 min read",
+        "title": "Portable Induction Cooker: Which End Buyers Reorder It?",
+        "description": "Ultra-slim portable induction cookers suit renters, small kitchens and backup stations. See who reorders, what to spec and lead times — get a quote.",
+        "excerpt": "A portable cooker can be your fastest-turning line. See which end buyers reorder it, what to lock before ordering, and the real lead time — so you add a line that moves.",
+        "related": ["article-market-fit-stocking", "article-retail-packaging-sell", "article-built-in-vs-countertop"],
+        "cta_title": "Add a portable line that moves",
+        "cta_text": "Tell us who buys it — renters, stalls or backup kitchens — and we will confirm the model, safety set and lead time for your market.",
+        "wa_text": "Hi Vortix Kitchen, I want to add a portable induction cooker for [renters / food stalls / restaurant backup]. Which model, wattage and safety set do you recommend, and what is the lead time?",
+        "mail_subject": "Portable induction cooker for my market",
+        "mail_body": "Hi Vortix Kitchen, I'm considering a portable/ultra-slim induction cooker for [end buyer]. Please confirm the model, wattage band, safety features, MOQ and lead time for my market.",
+        "body": """<p>A portable induction cooker can be the fastest-turning line on your shelf, yet many importers never stock it. This guide shows which end buyers reorder it, what to spec before ordering, and the real lead times — so you add a line that moves.</p>
+<h2>Who actually reorders a portable cooker?</h2>
+<p>Renters, students, small flats and food stalls buy it because it is slim, light and plug-in. Restaurants keep one as a backup burner. Our range covers ultra-slim portable, single and double-burner induction — one model can serve several end buyers, which is why this line turns faster than a niche unit.</p>
+<h2>What should you lock before ordering?</h2>
+<p>Fix the wattage band, single or double hob, and the safety set — overheat, overvoltage, auto-shutoff and child lock. Confirm logo, packaging, body colour and function settings for your label. Exact wattage is confirmed on the quote; MOQ starts at 100 units.</p>
+<h2>How fast can you restock it?</h2>
+<p>Standard orders ship in 15–30 days; custom OEM/ODM with sampling takes 30–45 days. Every unit carries a 1-year warranty, so a fast-moving line stays simple to support.</p>""",
+        "faq": [
+            ("Is a portable cooker only for home users?", "No. Renters and small kitchens buy it, but cafés and stalls use it as a compact or backup burner. One model can serve both."),
+            ("Can I put my own brand on it?", "Yes. Logo, packaging, body colour and function settings can be set for your label, with MOQ from 100 units."),
+            ("What about warranty on a fast-moving line?", "Every unit carries a 1-year warranty, so a high-turnover line stays simple to support."),
         ],
     },
 ]
