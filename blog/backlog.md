@@ -102,10 +102,10 @@
 ### H. 关键词反哺新增（2026-12-14 周一关键词分析周报产出；全部 [ ] 待雪姐批，不自动写发）
 > 数据来源：GSC Search Analytics 最近 7 个完整日（2026-12-06~12-12）。实测仅 5 个词有展示、合计 8 次、0 点击，全部为 induction vs infrared 对比词族，全部落在 `article-induction-vs-infrared.html`，平均排名 65–88（远离 8–20 临界区）。数据量极小，结论只覆盖实际展示到的词；谷歌省略低量与匿名查询，不代表无其他需求。两篇均站卖家一边、促单导向，不写退货/索赔/防厂/认证/说明书/付款/FOB 到门价；参数以报价单为准不编造。
 
-- [ ] **把"电磁 vs 电陶"变成货架前 30 秒成交话术：给零售商的一页对比**（slug 建议：article-induction-vs-infrared-sell-sheet）
+- [x] **把"电磁 vs 电陶"变成货架前 30 秒成交话术：给零售商的一页对比**（slug：article-induction-vs-infrared-sell-sheet；2026-12-17 经雪姐批准上线 ✅）
   - 对应词：`induction cooker vs infrared` / `what is the difference between induction cooktop and infrared cooktop`（问句式，买家处在早期了解阶段）
   - 动作：新增内容页，给进口商一张能直接转给下游销售的回答模板——什么终端客户推电磁（要快、好清洁）、什么客户推电陶（圆底锅/老锅、不挑锅具），把高频对比疑问变成终端当场能选的理由→促成交。自然短句，不列 PO 模板。
-  - 状态：仅立项，未写草稿、未上线，待雪姐批。
+  - 状态：✅ 已上线（2026-12-17，雪姐「明天发」预授权批准）。草稿留档 `drafts/2026-12-15-article-induction-vs-infrared-sell-sheet.md`。
 - [ ] **电磁+电陶两条线一起进：只押一种炉型会少覆盖一半终端**（slug 建议：article-dual-line-stocking）
   - 对应词：`infrared cooker vs induction cooker` / `induction vs infrared cooktop`（对比词族延伸的选货意图）
   - 动作：新增内容页，讲清两种炉型终端客群互补——电磁主打快热/易清洁的城市家庭，电陶兼容所有锅具、适合圆底锅/老锅市场；进口商两条线一起进，一次覆盖更多终端买家→多下单。与已上线 article-market-fit-stocking（按区域选款）、待批 article-price-tiers（价位阶梯）维度不同，不撞车。

@@ -19,8 +19,8 @@ ROOT = os.path.dirname(HERE)
 
 WA_NUMBER = "8613790093901"
 EMAIL = "Shirley20193@163.com"
-DATE_ISO = "2026-12-16"
-DATE_HUMAN = "Dec 16, 2026"
+DATE_ISO = "2026-12-17"
+DATE_HUMAN = "Dec 17, 2026"
 
 # Series order used on the blog index.
 SERIES = [
@@ -1178,6 +1178,35 @@ ARTICLES = [
             ("Is a portable cooker only for home users?", "No. Renters and small kitchens buy it, but cafés and stalls use it as a compact or backup burner. One model can serve both."),
             ("Can I put my own brand on it?", "Yes. Logo, packaging, body colour and function settings can be set for your label, with MOQ from 100 units."),
             ("What about warranty on a fast-moving line?", "Every unit carries a 1-year warranty, so a high-turnover line stays simple to support."),
+        ],
+    },
+    {
+        "slug": "article-induction-vs-infrared-sell-sheet",
+        "series": "buying",
+        "cat": "BUYING DECISION",
+        "footer_label": "Induction vs Infrared Sheet",
+        "image": "page5_img2.jpeg",
+        "readtime": "2 min read",
+        "title": "Induction vs Infrared: Give Retailers the 30-Second Answer",
+        "description": "Give retailers a one-page induction vs infrared comparison for the shelf. Turn a buyer's question into a confident pick - and more reorders for you.",
+        "excerpt": "Your dealer staff have seconds to answer induction or infrared. One clear comparison sheet turns a split-second question into a confident choice - and confident buyers buy, then reorder.",
+        "related": ["article-induction-vs-infrared", "article-retail-packaging-sell", "article-market-fit-stocking"],
+        "cta_title": "Want a shelf sheet your dealers can actually use?",
+        "cta_text": "Tell us who your dealers sell to - we will help you shape a one-page induction-vs-infrared comparison they can put on the counter and in the WhatsApp catalog.",
+        "wa_text": "Hi Vortix Kitchen, can you help me make a one-page induction vs infrared shelf sheet for my dealers?",
+        "mail_subject": "Induction vs infrared shelf sheet",
+        "mail_body": "Hi Vortix Kitchen, please help me prepare a one-page induction-vs-infrared comparison sheet my dealers can use at the shelf.",
+        "body": """<p>Your dealer salesperson has seconds to answer induction or infrared. A clear one-page comparison turns that split-second question into a confident choice — and confident buyers buy, then reorder. Give your dealers a shelf tool that closes sales instead of losing them to hesitation.</p>
+<h2>What does a buyer actually ask at the shelf?</h2>
+<p>Your dealer staff hear two questions: will it work with my pots, and which heats faster? A vague answer stalls the sale. A single comparison sheet answers both in seconds, so the buyer picks today instead of walking away to think.</p>
+<h2>Induction or infrared - who is each one for?</h2>
+<p>Induction heats magnetic-bottom pots directly and responds fast, with a cool surface that wipes clean — pitch it to buyers who already own magnetic cookware. Infrared ceramic works with all cookware types, including round-bottom and non-magnetic pots — pitch it where cookware is mixed or older.</p>
+<h2>How do you get this in front of every dealer?</h2>
+<p>Print the sheet for the counter and drop the same page into your WhatsApp catalog. One consistent answer across every dealer means fewer wrong picks, faster decisions, and steady reorders — which is exactly how a good product line earns shelf space.</p>""",
+        "faq": [
+            ("Do I need different pots for induction?", "Induction needs a magnetic-bottom pan; infrared ceramic heats any cookware, so it suits mixed or older pots."),
+            ("Which one should a retailer recommend to a buyer with mixed cookware?", "Infrared ceramic - it works with all cookware types, so there is no 'wrong pot' to worry about."),
+            ("Will the same answer work across all my dealers?", "Yes. One printed or WhatsApp-ready comparison keeps the pitch consistent, so every salesperson gives the same confident answer."),
         ],
     },
 ]
