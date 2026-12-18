@@ -110,6 +110,13 @@
   - 对应词：`infrared cooker vs induction cooker` / `induction vs infrared cooktop`（对比词族延伸的选货意图）
   - 动作：新增内容页，讲清两种炉型终端客群互补——电磁主打快热/易清洁的城市家庭，电陶兼容所有锅具、适合圆底锅/老锅市场；进口商两条线一起进，一次覆盖更多终端买家→多下单。与已上线 article-market-fit-stocking（按区域选款）、待批 article-price-tiers（价位阶梯）维度不同，不撞车。
   - 状态：仅立项，未写草稿、未上线，待雪姐批。
+- [ ] **工厂直采还是经贸易商下单：进口商怎么选供应商才把货做对、把生意做大**（slug：article-factory-direct-vs-trader；2026-12-17 自拟并出草稿，待雪姐批）
+  - 素材（WorkBuddy 拟，站卖家一边、Vortix 本身是佛山源头工厂）：①钩子=中间商多一层，定制/规格/售后责任易失真，出事工厂与贸易商互相推诿，砸的是进口商自己的货架与招牌。②可验证数据=logo/packaging/body colour/power/function settings 可定制、MOQ 100、1 年保修、四项标准安全保护、佛山顺德源头工厂 since 2010 / 100+ 品牌（均来自产品档案）。③可执行=下单前书面确认定制范围/保修条款/标准与定制交期口径（交期以报价单为准）+ 视频看厂 + 指定单一对接人。④落点=帮客户选对供应商、把货做对、长期合作多下单，促单导向，不写退货/索赔/防厂/砍价/认证/付款/FOB 到门价。
+  - 状态：草稿已出（`drafts/2026-12-17-article-factory-direct-vs-trader.md`），正文 197 词 / Title 58 / Desc 148 / BLUF 46；待雪姐批；未勾 ✅、未上线。
+- [x] **红外陶瓷炉怎么发热、为什么不挑锅、哪些终端客群会复购、下单锁什么**（已上线：article-infrared-cooker-technology；2026-12-18 雪姐明确批准「可以发布」，硬技术选货角度）
+  - 对应空白：已上线 article-induction-vs-infrared（选哪个对比）、article-induction-vs-infrared-sell-sheet（零售商 30 秒话术）、待批 article-dual-line-stocking（两条线组货）都只给"红外兼容所有锅具"这个结论，无一篇讲红外炉本体发热原理 + 复购客群 + 选货锁定项。
+  - 素材（WorkBuddy 拟，站卖家一边、Vortix 同时供电磁与电陶两条线）：①发热原理=陶瓷玻璃面板下电热元件加热玻璃→辐射进锅底，无磁场、无需线圈匹配，故兼容所有锅具（圆底炒锅/老锅/玻璃/陶锅）。②复购客群=用圆底 karahi/炒锅的市场、保留老锅的家庭，不换锅就能用，吃到电磁炉覆盖不到的厨房；与电磁线并排进，一柜覆盖两类厨房→卖得更快多返单。③下单可锁=功率档/控制方式/机身色/logo/包装可定制、MOQ 100、1 年保修、四项安全保护；红外单炉功率档案未列，不写瓦数、引导以报价单确认。④落点=帮客户多覆盖一类终端、把生意做大，促单导向，不写退货/索赔/防厂/算账/认证/付款/FOB 到门价。
+  - 状态：**已上线（2026-12-18）**。雪姐明确批准「可以发布」。草稿留档 `drafts/2026-12-18-article-infrared-cooker-technology.md`；正文 165 词 / Title 52 / Desc 144 / BLUF 42，站卖家一边、铁律二自检合规。线上 `article-infrared-cooker-technology.html` 200，sitemap 48 条、llms 含导读+问法；commit 见工作记录，IndexNow 与 GSC Inspection 已提交。
 
 ## 写作计划（6 周，每周一自动化上线；之后循环补充 A–E 剩余项）
 - **W1** ✅ pain-oem-brand（已上线）；pain-nigeria-soncap 已删除（2026-08-27 雪姐判定废话）

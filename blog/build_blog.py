@@ -19,8 +19,8 @@ ROOT = os.path.dirname(HERE)
 
 WA_NUMBER = "8613790093901"
 EMAIL = "Shirley20193@163.com"
-DATE_ISO = "2026-12-17"
-DATE_HUMAN = "Dec 17, 2026"
+DATE_ISO = "2026-12-18"
+DATE_HUMAN = "Dec 18, 2026"
 
 # Series order used on the blog index.
 SERIES = [
@@ -1207,6 +1207,35 @@ ARTICLES = [
             ("Do I need different pots for induction?", "Induction needs a magnetic-bottom pan; infrared ceramic heats any cookware, so it suits mixed or older pots."),
             ("Which one should a retailer recommend to a buyer with mixed cookware?", "Infrared ceramic - it works with all cookware types, so there is no 'wrong pot' to worry about."),
             ("Will the same answer work across all my dealers?", "Yes. One printed or WhatsApp-ready comparison keeps the pitch consistent, so every salesperson gives the same confident answer."),
+        ],
+    },
+    {
+        "slug": "article-infrared-cooker-technology",
+        "series": "buying",
+        "cat": "BUYING DECISION",
+        "footer_label": "Infrared Tech",
+        "image": "page7_img2.jpeg",
+        "readtime": "2 min read",
+        "title": "Infrared Ceramic Cookers: How They Work and Who Buys",
+        "description": "Infrared ceramic works with every pot. See how it heats, which end buyers reorder it, and what to lock before you order. Ask Vortix for a quote.",
+        "excerpt": "Infrared ceramic wins over buyers who will not change their pots. See how it heats, why it fits round-bottom and old pans, and which end customers reorder it - so you stock the line your market cooks with.",
+        "related": ["article-induction-vs-infrared", "article-induction-vs-infrared-sell-sheet", "pain-pan-fit"],
+        "cta_title": "Stock the line your market's pots can use",
+        "cta_text": "Tell us what your customers cook with. We will suggest an infrared ceramic mix - wattage, controls, logo and packaging - that fits your shelf and your quote.",
+        "wa_text": "Hi Vortix Kitchen, I'm an importer. Can you suggest an infrared ceramic cooker line for markets using round-bottom and old pots?",
+        "mail_subject": "Infrared ceramic cooker line for my market",
+        "mail_body": "Hi Vortix Kitchen, please recommend an infrared ceramic cooker mix for my market, with wattage, custom options, MOQ and warranty.",
+        "body": """<p>Infrared ceramic cookers win over buyers who will not change their pots. This guide explains how they heat, why they fit round-bottom and old pans, and which end customers reorder them - so you stock the line your market actually cooks with.</p>
+<h2>How does an infrared ceramic cooker heat?</h2>
+<p>A ceramic glass top sits over an electric heating element. The element warms the glass, which radiates heat straight into the pan - no magnetic field, no special coil match. That is why it works with all cookware: round-bottom woks, old pots, glass and clay pots alike.</p>
+<h2>Who buys this line again and again?</h2>
+<p>Markets that cook with round-bottom karahi or woks, and households that keep their old pots, cannot use induction without replacing everything. Infrared ceramic lets them keep the cookware they already own, so it sells to the cooks induction misses. Add it beside your induction line and one container covers both kitchens.</p>
+<h2>What should you lock before ordering?</h2>
+<p>Power bands, control layout, body colour, logo and packaging can be set to your market; MOQ starts at 100 units, with a 1-year warranty and four standard safety protections. Confirm the exact wattage and lead time on the quote - we will build the mix your buyers cook with.</p>""",
+        "faq": [
+            ("Do I need special pots for infrared ceramic?", "No. It heats any cookware with a flat-enough base - magnetic or not, old or new. That is the whole reason buyers choose it."),
+            ("Is infrared the same as induction?", "No. Induction needs a magnetic pan and heats the pan directly; infrared ceramic heats a glass top that radiates into the pot, so it takes all cookware."),
+            ("Can I mix infrared and induction in one order?", "Yes. Both are standard lines with MOQ from 100 units; tell us your market and we will suggest the split."),
         ],
     },
 ]
