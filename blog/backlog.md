@@ -7,7 +7,7 @@
 ## 已上线（明细见下，数量随下架/新增浮动）
 - **Returns**：pain-dead-on-arrival / pain-cracked-glass / pain-slow-heating
 - **Reliability**：pain-igbt-overheat / pain-dusty-fan / pain-voltage-spike / **pain-cooling-fans** / **pain-insect-proof**
-- **Customs**：pain-wrong-plug / **pain-kazakhstan-eac**（认证类仅保留此 1 篇，其余删除）
+- **Customs**：**pain-kazakhstan-eac**（认证类仅保留此 1 篇，其余删除；pain-wrong-plug 已于 2026-12-19 经雪姐批准删除——长期未被 Google 收录、NEUTRAL/零展示，页面及全站相关链接已清除）
 - **Buying**：article-induction-vs-infrared / article-product-showcase / article-cookware-magnetism / article-switch-from-gas / **pain-oem-brand** / ~~pain-safe-payment（已下架删除）~~ / **pain-voltage-frequency** / **pain-moq-container-loading** / **pain-oem-vs-odm** / **pain-production-scheduling** / **pain-spare-parts-pool** / **pain-commercial-vs-home** / **pain-high-altitude** / **pain-commercial-power** / **pain-induction-cookware-myth** / **pain-bom-substitution** / **pain-warranty-math** / **pain-season-timing** / **pain-generator-power** / **pain-cold-climate** / **pain-induction-vs-lpg-cost** / **pain-private-label-mixup** / **pain-radiation-fear** / **pain-reorder-stockout** / **pain-retail-demo-fail** / **article-half-bridge-single-vs-dual**（2026-12-03 雪姐指定发布） / **article-market-fit-stocking**（2026-12-04 雪姐指定方向发布） / **article-retail-packaging-sell**（2026-12-07 雪姐从待审草稿中批准发布）
 
 ## 待写池（按主题分组；2026-09-05 起每日自动化每天 10:00 取第一个未勾选项上线，一天 1 篇）
@@ -117,6 +117,10 @@
   - 对应空白：已上线 article-induction-vs-infrared（选哪个对比）、article-induction-vs-infrared-sell-sheet（零售商 30 秒话术）、待批 article-dual-line-stocking（两条线组货）都只给"红外兼容所有锅具"这个结论，无一篇讲红外炉本体发热原理 + 复购客群 + 选货锁定项。
   - 素材（WorkBuddy 拟，站卖家一边、Vortix 同时供电磁与电陶两条线）：①发热原理=陶瓷玻璃面板下电热元件加热玻璃→辐射进锅底，无磁场、无需线圈匹配，故兼容所有锅具（圆底炒锅/老锅/玻璃/陶锅）。②复购客群=用圆底 karahi/炒锅的市场、保留老锅的家庭，不换锅就能用，吃到电磁炉覆盖不到的厨房；与电磁线并排进，一柜覆盖两类厨房→卖得更快多返单。③下单可锁=功率档/控制方式/机身色/logo/包装可定制、MOQ 100、1 年保修、四项安全保护；红外单炉功率档案未列，不写瓦数、引导以报价单确认。④落点=帮客户多覆盖一类终端、把生意做大，促单导向，不写退货/索赔/防厂/算账/认证/付款/FOB 到门价。
   - 状态：**已上线（2026-12-18）**。雪姐明确批准「可以发布」。草稿留档 `drafts/2026-12-18-article-infrared-cooker-technology.md`；正文 165 词 / Title 52 / Desc 144 / BLUF 42，站卖家一边、铁律二自检合规。线上 `article-infrared-cooker-technology.html` 200，sitemap 48 条、llms 含导读+问法；commit 见工作记录，IndexNow 与 GSC Inspection 已提交。
+- [x] **电磁感应加热原理：电怎么变成热、为什么锅热而玻璃不热、终端三问怎么答**（已上线：article-induction-heating-principle；2026-12-19 雪姐明确批准「发布」，硬技术选货角度，与红外篇成姊妹篇）
+  - 对应空白：已上线 half-bridge-circuit-explained 讲电路拓扑（IGBT+LC 谐振+频率调功）、cookware-magnetism 讲什么锅能用、pain-induction-vs-lpg-cost 讲成本账、pain-radiation-fear 只引用一句"heats the pan, not the air"——**无一篇系统讲电磁感应发热的物理原理本体**。与昨日上线 infrared-cooker-technology 成姊妹篇（一讲电磁发热、一讲红外发热），原理/炉型不同不撞车。
+  - 素材（WorkBuddy 拟，站卖家一边、Vortix 同时供电磁与电陶两条线）：①原理=高频交流电→线圈→交变磁场→磁性锅底涡流→锅自身发热，玻璃只承载不发热。②促单=三条可讲事实（快且响应好/面板凉好擦/效率~85% vs 燃气~45%）+ 两个高频疑问（玻璃为什么凉/为什么要磁性锅）自答。③下单可锁=功率档/控制方式/安全项/logo/包装可定制、全系列 1800–5000W、向工厂要线圈与效率规格、引导以报价单为准。④FAQ 第2问用"非磁性锅客户→我方红外炉兼容所有锅具"把话题引到自家另一条线。⑤落点=帮客户货架前当场成交、多返单，促单导向，不写退货/索赔/防厂/算账/认证/付款/FOB 到门价/噪音。
+  - 状态：✅ **已上线（2026-12-19）**。雪姐明确批准「发布」。草稿留档 `drafts/2026-12-19-article-induction-heating-principle.md`；正文 178 词 / Title 57 / Desc 147 / BLUF 39，站卖家一边、铁律二自检合规。线上 `article-induction-heating-principle.html` 200，sitemap 48 条（删 wrong-plug -1 + 本篇 +1）、llms 含导读+问法；封面 page7_img1.jpeg。commit 见工作记录，IndexNow 与 GSC Inspection 已提交。
 
 ## 写作计划（6 周，每周一自动化上线；之后循环补充 A–E 剩余项）
 - **W1** ✅ pain-oem-brand（已上线）；pain-nigeria-soncap 已删除（2026-08-27 雪姐判定废话）

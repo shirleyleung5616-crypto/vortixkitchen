@@ -19,8 +19,8 @@ ROOT = os.path.dirname(HERE)
 
 WA_NUMBER = "8613790093901"
 EMAIL = "Shirley20193@163.com"
-DATE_ISO = "2026-12-18"
-DATE_HUMAN = "Dec 18, 2026"
+DATE_ISO = "2026-12-19"
+DATE_HUMAN = "Dec 19, 2026"
 
 # Series order used on the blog index.
 SERIES = [
@@ -208,27 +208,9 @@ ARTICLES = [
     },
     # ---------------- CUSTOMS / COMPLIANCE ----------------
 
-    {
-        "slug": "pain-wrong-plug",
-        "series": "customs",
-        "cat": "CUSTOMS",
-        "footer_label": "Wrong Plug",
-        "image": "page6_img1.jpeg",
-        "readtime": "2 min read",
-        "title": "The Wrong Plug Held Your Whole Container — a $0.30 Decision Made Too Late",
-        "description": "The wrong plug can hold your whole container. Lock the plug for your market at tooling — a small decision made in time.",
-        "excerpt": "Wrong plug = a held container. Lock the plug at tooling — a $0.30 decision made in time.",
-        "related": ["article-induction-vs-infrared", "pain-voltage-frequency", "pain-kazakhstan-eac"],
-        "cta_title": "Don't let the plug hold your container?",
-        "cta_text": "Name your market and we'll lock the correct plug at tooling — written into the spec, not left to chance.",
-        "wa_text": "Hi Vortix Kitchen, which plug type do I need for [country]? Can you lock it at tooling?",
-        "mail_subject": "Plug type for my market",
-        "mail_body": "Hi Vortix Kitchen, please confirm the correct plug type for my market and lock it at tooling.",
-        "body": """<p>Voltage is uniform (220-240V, 50Hz) but plugs are not: C/F in Central Asia & much of SEA, G in Malaysia/Singapore, A/B in Thailand/Philippines. Wrong-plug shipments get held.</p>
-<h2>Do this</h2>
-<p>Lock the plug at tooling stage — a $0.30 call before production, not rework after. Write the plug type in the spec.</p>""",
-    },
-
+    # NOTE: pain-wrong-plug was removed on 2026-12-19 at Shirley's request
+    # (page never got crawled by Google after months; long-term NEUTRAL/zero impressions).
+    # Its related references in other articles were also removed to avoid dead links.
 
     # ---------------- BUYING / SELLING (single-topic, kept) ----------------
     {
@@ -379,7 +361,7 @@ ARTICLES = [
         "title": "Half Your Market Can't Use the Cooker — the Voltage Line Most Importers Miss",
         "description": "Ship the wrong voltage and the unit won't run or burns out. How to lock voltage and frequency to your market before production.",
         "excerpt": "Wrong voltage = a container of cookers that won't turn on. Lock the voltage to your market before production.",
-        "related": ["pain-voltage-spike", "pain-wrong-plug", "article-induction-vs-infrared"],
+        "related": ["pain-voltage-spike", "article-induction-vs-infrared"],
         "cta_title": "Not sure which voltage your market needs?",
         "cta_text": "Name your destination countries and we'll lock the correct voltage/frequency — or spec a wide-voltage (100-240V) unit that covers mixed markets.",
         "wa_text": "Hi Vortix Kitchen, my market uses [voltage]. Should I lock voltage or use a wide-voltage unit?",
@@ -406,7 +388,7 @@ ARTICLES = [
         "title": "Your Container Is Held at Khorgos — the EAC Mark Most Central Asia Importers Miss",
         "description": "A Kazakhstan-bound container held at the border because EAC certification wasn't done. The EAC (TR CU) conformity step that clears the Eurasian Economic Union.",
         "excerpt": "A Central Asia container held at the border for missing EAC. The TR CU mark that clears Kazakhstan and the EAEU.",
-        "related": ["pain-wrong-plug"],
+        "related": ["pain-voltage-frequency", "pain-cold-climate"],
         "cta_title": "Clearing Kazakhstan and EAEU customs without surprises?",
         "cta_text": "Tell us your destination in Central Asia or Russia — we'll confirm the EAC (TR CU) documentation and marking before production.",
         "wa_text": "Hi Vortix Kitchen, I import to Kazakhstan/Russia. Can you provide EAC (TR CU) certification and marking for cookers?",
@@ -1236,6 +1218,35 @@ ARTICLES = [
             ("Do I need special pots for infrared ceramic?", "No. It heats any cookware with a flat-enough base - magnetic or not, old or new. That is the whole reason buyers choose it."),
             ("Is infrared the same as induction?", "No. Induction needs a magnetic pan and heats the pan directly; infrared ceramic heats a glass top that radiates into the pot, so it takes all cookware."),
             ("Can I mix infrared and induction in one order?", "Yes. Both are standard lines with MOQ from 100 units; tell us your market and we will suggest the split."),
+        ],
+    },
+    {
+        "slug": "article-induction-heating-principle",
+        "series": "buying",
+        "cat": "BUYING DECISION",
+        "footer_label": "Induction Heating",
+        "image": "page7_img1.jpeg",
+        "readtime": "2 min read",
+        "title": "How Induction Cooking Works: Why the Pan Heats, Not Glass",
+        "description": "Induction heats the pan, not the glass. See how the coil and field work, why it cooks fast, and what to lock before you order. Ask us for the spec.",
+        "excerpt": "Induction cookers heat the pan itself with a magnetic field, not the glass top. This guide explains the coil-to-pan principle in plain terms and the questions buyers ask, so you can answer at the shelf and close the sale.",
+        "related": ["article-infrared-cooker-technology", "article-half-bridge-circuit-explained", "article-cookware-magnetism"],
+        "cta_title": "Answer the induction questions before they stop the sale",
+        "cta_text": "Tell us your market and we will suggest an induction mix - wattage, controls, logo and packaging - with the coil and efficiency spec your sales team can quote.",
+        "wa_text": "Hi Vortix Kitchen, I'm an importer. Can you explain how your induction cookers heat and send the spec for your range?",
+        "mail_subject": "Induction heating principle and spec for my market",
+        "mail_body": "Hi Vortix Kitchen, please send the coil and efficiency spec of your induction models and suggest a wattage and control mix for my market.",
+        "body": """<p>Induction cookers heat the pan itself with a magnetic field, not the glass top. This guide explains the coil-to-pan principle in plain terms and the questions buyers ask, so you can answer at the shelf and close the sale.</p>
+<h2>How does induction turn electricity into heat?</h2>
+<p>An electronic board sends high-frequency alternating current through a copper coil under the glass. That current builds a rapidly changing magnetic field. When a magnetic pan sits on top, the field drives eddy currents in the metal, and the pan's own resistance turns them into heat. The glass only carries the pan - it is not the heat source.</p>
+<h2>Why does that help you sell?</h2>
+<p>Heat is made in the pan, so it is fast and responsive, and the cool glass wipes clean. It is also efficient: induction transfers about 85% of energy into the food, versus roughly 45% for gas. Give buyers these three plain facts and the "why is the glass cool / why does it need a magnetic pan" questions answer themselves.</p>
+<h2>What should you lock before ordering?</h2>
+<p>Confirm the wattage band (our range runs 1800W to 5000W), control layout, safety set, logo and packaging for your market. Ask us for the coil and efficiency spec of the model you choose - we will build the mix your buyers cook with.</p>""",
+        "faq": [
+            ("Does an induction cooker heat the glass?", "No. The coil makes a magnetic field that heats the pan; the glass only holds the pan and stays cool to the touch."),
+            ("Why does it need a magnetic pan?", "The field must induce current in the metal, so non-magnetic pots will not heat. For buyers who keep such pots, our infrared ceramic line takes all cookware."),
+            ("Is induction efficient?", "Yes. About 85% of the energy reaches the food, against roughly 45% for gas - that is why it cooks fast and buyers spend less on fuel."),
         ],
     },
 ]
