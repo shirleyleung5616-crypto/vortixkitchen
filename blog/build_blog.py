@@ -19,8 +19,8 @@ ROOT = os.path.dirname(HERE)
 
 WA_NUMBER = "8613790093901"
 EMAIL = "Shirley20193@163.com"
-DATE_ISO = "2026-12-19"
-DATE_HUMAN = "Dec 19, 2026"
+DATE_ISO = "2026-12-22"
+DATE_HUMAN = "Dec 22, 2026"
 
 # Series order used on the blog index.
 SERIES = [
@@ -1247,6 +1247,35 @@ ARTICLES = [
             ("Does an induction cooker heat the glass?", "No. The coil makes a magnetic field that heats the pan; the glass only holds the pan and stays cool to the touch."),
             ("Why does it need a magnetic pan?", "The field must induce current in the metal, so non-magnetic pots will not heat. For buyers who keep such pots, our infrared ceramic line takes all cookware."),
             ("Is induction efficient?", "Yes. About 85% of the energy reaches the food, against roughly 45% for gas - that is why it cooks fast and buyers spend less on fuel."),
+        ],
+    },
+    {
+        "slug": "article-temperature-control-sensor",
+        "series": "buying",
+        "cat": "BUYING DECISION",
+        "footer_label": "Steady Simmer",
+        "image": "scene_kettle_breakfast.jpg",
+        "readtime": "2 min read",
+        "title": "How Induction Cookers Sense Heat and Hold a Steady Simmer",
+        "description": "A sensor under the glass reads pan heat so low heat stays low. See the feedback loop and the shelf line that closes the sale. Ask Vortix for the spec.",
+        "excerpt": "A heat sensor under the glass reads the pan and feeds the board, so low heat stays low. This guide explains the feedback loop behind a steady simmer and the line dealers can use at the shelf.",
+        "related": ["article-half-bridge-circuit-explained", "article-induction-heating-principle", "article-market-fit-stocking"],
+        "cta_title": "Want the simmer spec for the model you are considering?",
+        "cta_text": "Tell us your market and we will send the sensor layout and simmer test figures of the model, so your dealers can promise steady low heat with confidence.",
+        "wa_text": "Hi Vortix Kitchen, I'm an importer. Can you send the sensor layout and simmer test figures for the model you recommend for my market?",
+        "mail_subject": "Sensor layout and simmer test figures",
+        "mail_body": "Hi Vortix Kitchen, please send the sensor layout and simmer test figures of the induction model you recommend for my market, plus the control settings.",
+        "body": """<p>A heat sensor under the glass reads the pan and feeds the board, so low heat stays low. This guide explains the feedback loop behind a steady simmer and the line dealers can use at the shelf.</p>
+<h2>A sensor under the glass reads the pan</h2>
+<p>The pan heats first; the glass only carries it. A sensor under the ceramic top picks up that conducted heat, so the board knows when the pan is hot enough and when to ease off, without the cook watching a dial.</p>
+<h2>Feedback, not guesswork, holds the simmer</h2>
+<p>In a basic on-off cooker, power pulses fully on then off, so the pan swings hot and cool. With sensor feedback and a half-bridge circuit adjusting power smoothly, the board makes small corrections and holds an even simmer for porridge, sauces and keeping food warm — the style Central Asian and Russian buyers cook most.</p>
+<h2>What to tell the buyer at the shelf</h2>
+<p>Give dealers one line: "the cooker reads the pan and adjusts itself, so low heat stays low and your porridge does not catch." Ask us for the sensor layout and simmer test figures of the model you are considering.</p>""",
+        "faq": [
+            ("Does induction measure the food or the pan?", "It reads the pan through the glass, not the food; the board uses that reading to hold the set heat."),
+            ("Why does a cheap cooker swing between hot and cold?", "On-off control pulses full then zero. Sensor feedback plus smooth power adjustment keeps the heat even."),
+            ("What should I lock before ordering?", "Ask for the sensor layout, the simmer test result and the control settings, then print the same \"steady simmer\" line on your listing."),
         ],
     },
 ]

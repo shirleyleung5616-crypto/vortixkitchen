@@ -86,18 +86,18 @@
 - [x] **超薄便携电磁炉：哪些终端客户会复购、选货锁什么、补货节奏**（slug：article-portable-induction-range；2026-12-09 自拟出草稿，2026-12-16 经雪姐批准上线 ✅）
   - 素材（WorkBuddy 拟，站卖家一边、帮客户把生意做大）：①钩子=便携机是货架上周转最快的一条线，很多进口商却没进货。②可做的动作=先分清终端买家（租房客/学生/小户型/摊位/餐厅备用炉），再锁规格（功率档、单双灶、overheat/overvoltage/auto-shutoff/child lock 安全项、logo/包装/机身色/功能设定定制），再看补货节奏（标准 15–30 天、定制 30–45 天含打样）。③数据均来自产品档案，功率数值以报价为准不编造。④落点=帮客户补一条快周转产品线、把生意做大，不写退货/索赔/防厂。
   - 状态：✅ 已上线（2026-12-16，雪姐「今天发」批准）；commit 待填。草稿留档 `drafts/2026-12-09-article-portable-induction-range.md`。
-- [ ] **1 年保修怎么讲成终端下单的理由：listing 上那句话决定成交**（slug：article-warranty-trust；2026-12-10 自拟并出草稿，待雪姐批）
+- [x] **1 年保修怎么讲成终端下单的理由：listing 上那句话决定成交**（slug：article-warranty-trust；2026-12-10 自拟并出草稿）—— **已删除（2026-12-22 雪姐指令「其他4篇删除，不会发布」），草稿文件已删，未上线**
   - 素材（WorkBuddy 拟，站卖家一边、帮客户把货卖出去）：①钩子=终端在货架前犹豫"坏了没人管"，一句清楚的 1 年保修把犹豫变成下单，落点=成交而非退货。②可验证数据=1 年保修覆盖所有产品 + 四项标准安全保护（overheat/overvoltage/auto-shutoff/child lock），均来自产品档案。③可用动作=listing/报价/外箱同一行写清"保修期限 + 四项安全"，只承诺保修写明的内容，具体条款以报价单为准。④落点=把 Warranty 从成本项改写成促单话术，不写退货/索赔/防厂/认证/付款/FOB 到门价。
-  - 状态：草稿已出（`drafts/2026-12-10-article-warranty-trust.md`），待雪姐批；未勾 ✅、未上线。
+  - 状态：**已删除（2026-12-22）**。雪姐明确「其他4篇删除，不会发布」；草稿 `drafts/2026-12-10-article-warranty-trust.md` 已删除，从未上线、无线上页面需处理。
 - [x] **触摸还是旋钮：控制面板按市场怎么选，才不会被终端当成故障**（slug：article-control-panel-market；2026-12-14 雪姐批准「明天直接发」，2026-12-15 已上线）
   - 素材（WorkBuddy 拟，站卖家一边、帮客户一次选对卖得动）：①钩子=进口商按自己喜好定触摸屏，终端湿手/油手/戴手套按不动，就把好炉子当故障，口碑与复购一起丢。②可比较差异=触摸适合干净家用厨房（平面好擦 + child lock），旋钮适合摊位/户外/戴手套（一转到位）。③可执行=先定控制方式→再定图标与丝印语言→与买家确认 child lock 位置→按定制周期倒排排产。④数据全来自产品档案（1800–5000W 覆盖家用与商用、功能设定/logo/包装/机身色可定制、定制 30–45 天含打样、MOQ 100）；价差与按键寿命无档案→不写数字、引导以报价为准。
   - 状态：**已上线（2026-12-15）**。雪姐 12-14 明确批准「control-panel-market 明天直接发」，按预授权执行、无需再问；正文 194 词 / Title 57 / Desc 148 / BLUF 37，站卖家一边、铁律二自检合规。线上 `article-control-panel-market.html` 200，sitemap/llms 已同步，IndexNow 与 GSC Inspection 已提交。
 - [x] **嵌入式还是台式：按市场厨房的安装条件定机型形态**（slug：article-built-in-vs-countertop；2026-12-14 雪姐批准上线，已发布）
   - 素材（WorkBuddy 拟，站卖家一边、帮客户一次选对到货能卖）：①钩子=按外观和价格订了一柜嵌入式双灶，货到发现市场是旧台面、租房、摊位厨房，没人愿意开孔，货压仓而台式机照常走。②可执行=看新建/翻新占比→问谁负责开孔（橱柜商/石材店/买家自己）→看租房与搬家比例；嵌入式=双独立加热区+独立触控，台式/超薄=免开孔。③可锁定项=开孔尺寸与随箱开孔图、说明书语言、彩盒文案，均属 OEM 定制范围；MOQ 100/型号起、打样 7–10 天；量产交期以报价单为准。
   - 状态：**已上线（2026-12-14）**。雪姐明确批准发布；正文 191 词 / Title 54 / Desc 154 / BLUF 35，站卖家一边、铁律二自检合规；线上 `article-built-in-vs-countertop.html` 200，sitemap/llms 已同步，IndexNow 与 GSC Inspection 已提交。
-- [ ] **只进一个价位最慢：用功率/灶数/形态搭入门—中端—高端三档阶梯组货**（slug：article-price-tiers；2026-12-14 自拟并出草稿，待雪姐批）
+- [x] **只进一个价位最慢：用功率/灶数/形态搭入门—中端—高端三档阶梯组货**（slug：article-price-tiers；2026-12-14 自拟并出草稿）—— **已删除（2026-12-22 雪姐指令「其他4篇删除，不会发布」），草稿文件已删，未上线**
   - 素材（WorkBuddy 拟，站卖家一边、帮客户一次进对货结构、覆盖更多买家、把生意做大）：①钩子=只进单一价位，预算型买家嫌贵走低端、要双灶/商用功率的走高端，货卡在竞争最狠的中间价、整柜走得慢。②可执行=用现成机型搭梯子——入门单灶 1800W 起 / MOQ 100 走量，中端双灶或更高功率做利润核心，高端半桥双灶/商用机/红外电陶炉（兼容所有锅具）；三档都是真实产品线。③可比较差异与动作=用灶数/功率段/机身色/包装拉开，均属 OEM 定制（logo/包装/机身色/功率规格/功能设定），让每档看起来是刻意设计；MOQ 与交期以报价单为准。
-  - 状态：草稿已出（`drafts/2026-12-14-article-price-tiers.md`），正文 167 词 / Title 50 / Desc 150 / BLUF 41；待雪姐批；未勾 ✅、未上线。
+  - 状态：**已删除（2026-12-22）**。雪姐明确「其他4篇删除，不会发布」；草稿 `drafts/2026-12-14-article-price-tiers.md` 已删除，从未上线、无线上页面需处理。
 
 ### H. 关键词反哺新增（2026-12-14 周一关键词分析周报产出；全部 [ ] 待雪姐批，不自动写发）
 > 数据来源：GSC Search Analytics 最近 7 个完整日（2026-12-06~12-12）。实测仅 5 个词有展示、合计 8 次、0 点击，全部为 induction vs infrared 对比词族，全部落在 `article-induction-vs-infrared.html`，平均排名 65–88（远离 8–20 临界区）。数据量极小，结论只覆盖实际展示到的词；谷歌省略低量与匿名查询，不代表无其他需求。两篇均站卖家一边、促单导向，不写退货/索赔/防厂/认证/说明书/付款/FOB 到门价；参数以报价单为准不编造。
@@ -106,21 +106,30 @@
   - 对应词：`induction cooker vs infrared` / `what is the difference between induction cooktop and infrared cooktop`（问句式，买家处在早期了解阶段）
   - 动作：新增内容页，给进口商一张能直接转给下游销售的回答模板——什么终端客户推电磁（要快、好清洁）、什么客户推电陶（圆底锅/老锅、不挑锅具），把高频对比疑问变成终端当场能选的理由→促成交。自然短句，不列 PO 模板。
   - 状态：✅ 已上线（2026-12-17，雪姐「明天发」预授权批准）。草稿留档 `drafts/2026-12-15-article-induction-vs-infrared-sell-sheet.md`。
-- [ ] **电磁+电陶两条线一起进：只押一种炉型会少覆盖一半终端**（slug 建议：article-dual-line-stocking）
+- [x] **电磁+电陶两条线一起进：只押一种炉型会少覆盖一半终端**（slug 建议：article-dual-line-stocking）—— **已删除（2026-12-22 雪姐指令「其他4篇删除，不会发布」），草稿文件已删，未上线**
   - 对应词：`infrared cooker vs induction cooker` / `induction vs infrared cooktop`（对比词族延伸的选货意图）
   - 动作：新增内容页，讲清两种炉型终端客群互补——电磁主打快热/易清洁的城市家庭，电陶兼容所有锅具、适合圆底锅/老锅市场；进口商两条线一起进，一次覆盖更多终端买家→多下单。与已上线 article-market-fit-stocking（按区域选款）、待批 article-price-tiers（价位阶梯）维度不同，不撞车。
-  - 状态：仅立项，未写草稿、未上线，待雪姐批。
-- [ ] **工厂直采还是经贸易商下单：进口商怎么选供应商才把货做对、把生意做大**（slug：article-factory-direct-vs-trader；2026-12-17 自拟并出草稿，待雪姐批）
+  - 状态：**已删除（2026-12-22）**。雪姐明确「其他4篇删除，不会发布」；草稿 `drafts/2026-12-16-article-dual-line-stocking.md` 已删除，从未上线、无线上页面需处理。
+- [x] **工厂直采还是经贸易商下单：进口商怎么选供应商才把货做对、把生意做大**（slug：article-factory-direct-vs-trader；2026-12-17 自拟并出草稿）—— **已删除（2026-12-22 雪姐指令「其他4篇删除，不会发布」），草稿文件已删，未上线**
   - 素材（WorkBuddy 拟，站卖家一边、Vortix 本身是佛山源头工厂）：①钩子=中间商多一层，定制/规格/售后责任易失真，出事工厂与贸易商互相推诿，砸的是进口商自己的货架与招牌。②可验证数据=logo/packaging/body colour/power/function settings 可定制、MOQ 100、1 年保修、四项标准安全保护、佛山顺德源头工厂 since 2010 / 100+ 品牌（均来自产品档案）。③可执行=下单前书面确认定制范围/保修条款/标准与定制交期口径（交期以报价单为准）+ 视频看厂 + 指定单一对接人。④落点=帮客户选对供应商、把货做对、长期合作多下单，促单导向，不写退货/索赔/防厂/砍价/认证/付款/FOB 到门价。
-  - 状态：草稿已出（`drafts/2026-12-17-article-factory-direct-vs-trader.md`），正文 197 词 / Title 58 / Desc 148 / BLUF 46；待雪姐批；未勾 ✅、未上线。
+  - 状态：**已删除（2026-12-22）**。雪姐明确「其他4篇删除，不会发布」；草稿 `drafts/2026-12-17-article-factory-direct-vs-trader.md` 已删除，从未上线、无线上页面需处理。
 - [x] **红外陶瓷炉怎么发热、为什么不挑锅、哪些终端客群会复购、下单锁什么**（已上线：article-infrared-cooker-technology；2026-12-18 雪姐明确批准「可以发布」，硬技术选货角度）
-  - 对应空白：已上线 article-induction-vs-infrared（选哪个对比）、article-induction-vs-infrared-sell-sheet（零售商 30 秒话术）、待批 article-dual-line-stocking（两条线组货）都只给"红外兼容所有锅具"这个结论，无一篇讲红外炉本体发热原理 + 复购客群 + 选货锁定项。
+  - 对应空白：已上线 article-induction-vs-infrared（选哪个对比）、article-induction-vs-infrared-sell-sheet（零售商 30 秒话术）、（原立项的 article-dual-line-stocking 两条线组货已于 2026-12-22 删除）都只给"红外兼容所有锅具"这个结论，无一篇讲红外炉本体发热原理 + 复购客群 + 选货锁定项。
   - 素材（WorkBuddy 拟，站卖家一边、Vortix 同时供电磁与电陶两条线）：①发热原理=陶瓷玻璃面板下电热元件加热玻璃→辐射进锅底，无磁场、无需线圈匹配，故兼容所有锅具（圆底炒锅/老锅/玻璃/陶锅）。②复购客群=用圆底 karahi/炒锅的市场、保留老锅的家庭，不换锅就能用，吃到电磁炉覆盖不到的厨房；与电磁线并排进，一柜覆盖两类厨房→卖得更快多返单。③下单可锁=功率档/控制方式/机身色/logo/包装可定制、MOQ 100、1 年保修、四项安全保护；红外单炉功率档案未列，不写瓦数、引导以报价单确认。④落点=帮客户多覆盖一类终端、把生意做大，促单导向，不写退货/索赔/防厂/算账/认证/付款/FOB 到门价。
   - 状态：**已上线（2026-12-18）**。雪姐明确批准「可以发布」。草稿留档 `drafts/2026-12-18-article-infrared-cooker-technology.md`；正文 165 词 / Title 52 / Desc 144 / BLUF 42，站卖家一边、铁律二自检合规。线上 `article-infrared-cooker-technology.html` 200，sitemap 48 条、llms 含导读+问法；commit 见工作记录，IndexNow 与 GSC Inspection 已提交。
 - [x] **电磁感应加热原理：电怎么变成热、为什么锅热而玻璃不热、终端三问怎么答**（已上线：article-induction-heating-principle；2026-12-19 雪姐明确批准「发布」，硬技术选货角度，与红外篇成姊妹篇）
   - 对应空白：已上线 half-bridge-circuit-explained 讲电路拓扑（IGBT+LC 谐振+频率调功）、cookware-magnetism 讲什么锅能用、pain-induction-vs-lpg-cost 讲成本账、pain-radiation-fear 只引用一句"heats the pan, not the air"——**无一篇系统讲电磁感应发热的物理原理本体**。与昨日上线 infrared-cooker-technology 成姊妹篇（一讲电磁发热、一讲红外发热），原理/炉型不同不撞车。
   - 素材（WorkBuddy 拟，站卖家一边、Vortix 同时供电磁与电陶两条线）：①原理=高频交流电→线圈→交变磁场→磁性锅底涡流→锅自身发热，玻璃只承载不发热。②促单=三条可讲事实（快且响应好/面板凉好擦/效率~85% vs 燃气~45%）+ 两个高频疑问（玻璃为什么凉/为什么要磁性锅）自答。③下单可锁=功率档/控制方式/安全项/logo/包装可定制、全系列 1800–5000W、向工厂要线圈与效率规格、引导以报价单为准。④FAQ 第2问用"非磁性锅客户→我方红外炉兼容所有锅具"把话题引到自家另一条线。⑤落点=帮客户货架前当场成交、多返单，促单导向，不写退货/索赔/防厂/算账/认证/付款/FOB 到门价/噪音。
   - 状态：✅ **已上线（2026-12-19）**。雪姐明确批准「发布」。草稿留档 `drafts/2026-12-19-article-induction-heating-principle.md`；正文 178 词 / Title 57 / Desc 147 / BLUF 39，站卖家一边、铁律二自检合规。线上 `article-induction-heating-principle.html` 200，sitemap 48 条（删 wrong-plug -1 + 本篇 +1）、llms 含导读+问法；封面 page7_img1.jpeg。commit 见工作记录，IndexNow 与 GSC Inspection 已提交。
+- [ ] **电磁 + 电陶两条线统一贴牌：把两种炉型做成一套 OEM 货架系列**（slug 建议：article-oem-dual-line-branding；2026-12-22 关键词周报立项，本周 GSC 采集故障、沿用 12-14 实测词族）
+  - 对应词（沿用 2026-12-14 实测，非本周新数据）：`induction cooker vs infrared cooker` / `induction vs infrared cooktop`（对比词后半段「选完炉型怎么下单」意图）
+  - 动作：新增内容页 + 从 `article-induction-vs-infrared.html`、`article-induction-vs-infrared-sell-sheet.html`、待批 `article-dual-line-stocking` 补内链。站卖家一边：Vortix 同时供电磁与电陶两条线，logo / 机身色 / 彩盒 / 功能设定均可 OEM 定制，进口商可把两类终端厨房做成统一视觉的一套货架系列，提升货架辨识度与返单。与待批 `article-dual-line-stocking`（为什么两条线都要进）、已上线 `article-retail-packaging-sell`（单品包装）、`pain-oem-brand`（单一品牌启动）角度不撞车。
+  - 合规自检：促单导向，不写退货/索赔/防厂/砍价/认证/说明书/付款/FOB 到门价/PO 模板；MOQ 100、1 年保修、四项安全保护均取自产品档案，价差与交期以报价单为准。
+  - 状态：**[ ] 仅立项，未写草稿、未上线，待雪姐批**（本任务严禁任何发布与改线动作）。
+- [x] **电磁炉怎么知道锅温、怎么把小火稳住：面板下测温探头与反馈闭环原理，终端三问怎么答**（已上线：article-temperature-control-sensor；2026-12-22 雪姐明确批准「发布」，第三块硬技术角度）
+  - 对应空白：已上线 infrared-cooker-technology（红外发热原理）、induction-heating-principle（电磁感应发热原理，讲"热从哪来"）、half-bridge-circuit-explained（讲"功率怎么调"，仅顺带提 linear power control→low steady heat）——**无一篇系统讲"温度怎么测、怎么反馈稳住小火"**。三块互补：发热原理 / 功率调节 / 测温闭环，不撞车。
+  - 素材（WorkBuddy 拟，站卖家一边）：①原理=面板下测温探头读取锅底回传温度→反馈给控制板→平滑调功；对比通断脉冲式（全开/全关致锅温忽高忽低），闭环能稳住小火炖煮/保温。②市场落点=中亚/俄罗斯买家最吃"稳火炖煮"（粥/酱汁/保温），帮客户在货架前把"低火稳、粥不糊"讲清楚→终端信服→促单多返单。③下单可锁=向工厂要 sensor layout 与 simmer test 数据，引导以规格书为准；产品档案无 NTC 探头型号/温度点具体数值，正文不写任何具体参数。④合规=促单导向，不写退货/索赔/防厂/算账/认证/付款/FOB 到门价/噪音；铁律二自检不把问题揽到自家头上。
+  - 状态：**✅ 已上线（2026-12-22）**。雪姐明确批准「发布」；草稿留档 `drafts/2026-12-22-article-temperature-control-sensor.md`；正文 199 词 / Title 57 / Desc 150 / BLUF 48，站卖家一边、铁律二自检合规。封面 scene_kettle_breakfast.jpg（烧水壶保温场景）；线上 article-temperature-control-sensor.html 200，sitemap 49 条、llms 含导读+问法；commit 见工作记录，IndexNow 与 GSC Inspection 已提交。
 
 ## 写作计划（6 周，每周一自动化上线；之后循环补充 A–E 剩余项）
 - **W1** ✅ pain-oem-brand（已上线）；pain-nigeria-soncap 已删除（2026-08-27 雪姐判定废话）
