@@ -19,8 +19,8 @@ ROOT = os.path.dirname(HERE)
 
 WA_NUMBER = "8613790093901"
 EMAIL = "Shirley20193@163.com"
-DATE_ISO = "2026-12-22"
-DATE_HUMAN = "Dec 22, 2026"
+DATE_ISO = "2026-12-23"
+DATE_HUMAN = "Dec 23, 2026"
 
 # Series order used on the blog index.
 SERIES = [
@@ -1276,6 +1276,35 @@ ARTICLES = [
             ("Does induction measure the food or the pan?", "It reads the pan through the glass, not the food; the board uses that reading to hold the set heat."),
             ("Why does a cheap cooker swing between hot and cold?", "On-off control pulses full then zero. Sensor feedback plus smooth power adjustment keeps the heat even."),
             ("What should I lock before ordering?", "Ask for the sensor layout, the simmer test result and the control settings, then print the same \"steady simmer\" line on your listing."),
+        ],
+    },
+    {
+        "slug": "article-oem-dual-line-branding",
+        "series": "buying",
+        "cat": "BUYING DECISION",
+        "footer_label": "Unified OEM Shelf",
+        "image": "scene_stirfry_shrimp.jpg",
+        "readtime": "2 min read",
+        "title": "OEM Induction & Infrared Cookers: Build One Brand Shelf",
+        "description": "Stock induction and infrared under one OEM brand. Match logo, body colour and cartons across both lines, with MOQ from 100 units. Ask Vortix for a quote.",
+        "excerpt": "Stock induction and infrared under one OEM brand. Match logo, body colour and cartons across both lines so a two-type shelf reads as one series and builds repeat business.",
+        "related": ["article-induction-vs-infrared", "article-induction-vs-infrared-sell-sheet", "article-retail-packaging-sell"],
+        "cta_title": "Want one private-label series covering both cooker types?",
+        "cta_text": "Send your market, logo and target mix to Vortix on WhatsApp (+86 13790093901) or email Shirley20193@163.com - we will propose the induction and infrared range and confirm specs on the quote.",
+        "wa_text": "Hi Vortix Kitchen, I'm an importer. Can you propose an OEM induction and infrared range under one brand for my market?",
+        "mail_subject": "One OEM brand across induction and infrared cookers",
+        "mail_body": "Hi Vortix Kitchen, please propose an induction and infrared range under one OEM brand for my market, with logo, body colour, carton artwork and mixed-model MOQ confirmed on the quote.",
+        "body": """<p>An importer stocking induction for city homes and infrared for round-bottom-pot kitchens often buys the two lines separately. On the shelf they read as two unrelated brands, so each purchase starts from zero instead of building your name.</p>
+<h2>Why do two cooker lines look like two brands?</h2>
+<p>Induction spans 1800W to 5000W and needs magnetic pans; infrared ceramic works with all cookware, including round-bottom woks. Different models make sense, different looks do not. Set logo, colour and cartons separately and buyers see two suppliers.</p>
+<h2>What should match across the two lines?</h2>
+<p>Use one logo treatment, one body colour family and the same carton layout on both, with local-language copy and function settings aligned. Both lines carry our 1-year warranty and four standard safety protections - overheat, overvoltage, auto-shutoff, child lock - so your promise stays consistent.</p>
+<h2>How do you order both under one label?</h2>
+<p>Send your market, buyer groups and artwork. We build the induction and infrared mix under your label: logo, packaging, body colour and function settings. Standard models start at MOQ 100 units, mixed models in one container are welcome; exact pricing and lead time are confirmed on the quote.</p>""",
+        "faq": [
+            ("Can induction and infrared cookers share the same OEM branding?", "Yes. Vortix produces both lines and applies your logo, body colour, packaging and function settings across them so the range reads as one series."),
+            ("Do I have to order the same quantity of each type?", "Standard models start at MOQ 100 units, and mixed models in one container are welcome. Confirm the exact mix and lead time on the quote."),
+            ("What stays consistent across my two lines?", "Both carry a 1-year warranty and four standard safety protections - overheat, overvoltage, auto-shutoff and child lock - alongside your aligned logo and carton artwork."),
         ],
     },
 ]

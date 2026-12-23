@@ -121,11 +121,11 @@
   - 对应空白：已上线 half-bridge-circuit-explained 讲电路拓扑（IGBT+LC 谐振+频率调功）、cookware-magnetism 讲什么锅能用、pain-induction-vs-lpg-cost 讲成本账、pain-radiation-fear 只引用一句"heats the pan, not the air"——**无一篇系统讲电磁感应发热的物理原理本体**。与昨日上线 infrared-cooker-technology 成姊妹篇（一讲电磁发热、一讲红外发热），原理/炉型不同不撞车。
   - 素材（WorkBuddy 拟，站卖家一边、Vortix 同时供电磁与电陶两条线）：①原理=高频交流电→线圈→交变磁场→磁性锅底涡流→锅自身发热，玻璃只承载不发热。②促单=三条可讲事实（快且响应好/面板凉好擦/效率~85% vs 燃气~45%）+ 两个高频疑问（玻璃为什么凉/为什么要磁性锅）自答。③下单可锁=功率档/控制方式/安全项/logo/包装可定制、全系列 1800–5000W、向工厂要线圈与效率规格、引导以报价单为准。④FAQ 第2问用"非磁性锅客户→我方红外炉兼容所有锅具"把话题引到自家另一条线。⑤落点=帮客户货架前当场成交、多返单，促单导向，不写退货/索赔/防厂/算账/认证/付款/FOB 到门价/噪音。
   - 状态：✅ **已上线（2026-12-19）**。雪姐明确批准「发布」。草稿留档 `drafts/2026-12-19-article-induction-heating-principle.md`；正文 178 词 / Title 57 / Desc 147 / BLUF 39，站卖家一边、铁律二自检合规。线上 `article-induction-heating-principle.html` 200，sitemap 48 条（删 wrong-plug -1 + 本篇 +1）、llms 含导读+问法；封面 page7_img1.jpeg。commit 见工作记录，IndexNow 与 GSC Inspection 已提交。
-- [ ] **电磁 + 电陶两条线统一贴牌：把两种炉型做成一套 OEM 货架系列**（slug 建议：article-oem-dual-line-branding；2026-12-22 关键词周报立项，本周 GSC 采集故障、沿用 12-14 实测词族）
+- [x] **电磁 + 电陶两条线统一贴牌：把两种炉型做成一套 OEM 货架系列**（已上线：article-oem-dual-line-branding；2026-12-23 雪姐明确批准「发布」）
   - 对应词（沿用 2026-12-14 实测，非本周新数据）：`induction cooker vs infrared cooker` / `induction vs infrared cooktop`（对比词后半段「选完炉型怎么下单」意图）
   - 动作：新增内容页 + 从 `article-induction-vs-infrared.html`、`article-induction-vs-infrared-sell-sheet.html`、待批 `article-dual-line-stocking` 补内链。站卖家一边：Vortix 同时供电磁与电陶两条线，logo / 机身色 / 彩盒 / 功能设定均可 OEM 定制，进口商可把两类终端厨房做成统一视觉的一套货架系列，提升货架辨识度与返单。与待批 `article-dual-line-stocking`（为什么两条线都要进）、已上线 `article-retail-packaging-sell`（单品包装）、`pain-oem-brand`（单一品牌启动）角度不撞车。
   - 合规自检：促单导向，不写退货/索赔/防厂/砍价/认证/说明书/付款/FOB 到门价/PO 模板；MOQ 100、1 年保修、四项安全保护均取自产品档案，价差与交期以报价单为准。
-  - 状态：**[ ] 仅立项，未写草稿、未上线，待雪姐批**（本任务严禁任何发布与改线动作）。
+  - 状态：**✅ 已上线（2026-12-23）**。雪姐明确批准「发布」；草稿留档 `drafts/2026-12-23-article-oem-dual-line-branding.md`；正文 195 词 / Title 55 / Desc 153 / BLUF 44，站卖家一边、铁律二自检合规。线上 `article-oem-dual-line-branding.html` 200，sitemap 50 条、llms 含导读+问法。
 - [x] **电磁炉怎么知道锅温、怎么把小火稳住：面板下测温探头与反馈闭环原理，终端三问怎么答**（已上线：article-temperature-control-sensor；2026-12-22 雪姐明确批准「发布」，第三块硬技术角度）
   - 对应空白：已上线 infrared-cooker-technology（红外发热原理）、induction-heating-principle（电磁感应发热原理，讲"热从哪来"）、half-bridge-circuit-explained（讲"功率怎么调"，仅顺带提 linear power control→low steady heat）——**无一篇系统讲"温度怎么测、怎么反馈稳住小火"**。三块互补：发热原理 / 功率调节 / 测温闭环，不撞车。
   - 素材（WorkBuddy 拟，站卖家一边）：①原理=面板下测温探头读取锅底回传温度→反馈给控制板→平滑调功；对比通断脉冲式（全开/全关致锅温忽高忽低），闭环能稳住小火炖煮/保温。②市场落点=中亚/俄罗斯买家最吃"稳火炖煮"（粥/酱汁/保温），帮客户在货架前把"低火稳、粥不糊"讲清楚→终端信服→促单多返单。③下单可锁=向工厂要 sensor layout 与 simmer test 数据，引导以规格书为准；产品档案无 NTC 探头型号/温度点具体数值，正文不写任何具体参数。④合规=促单导向，不写退货/索赔/防厂/算账/认证/付款/FOB 到门价/噪音；铁律二自检不把问题揽到自家头上。
