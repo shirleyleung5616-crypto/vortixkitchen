@@ -131,6 +131,22 @@
   - 素材（WorkBuddy 拟，站卖家一边）：①原理=面板下测温探头读取锅底回传温度→反馈给控制板→平滑调功；对比通断脉冲式（全开/全关致锅温忽高忽低），闭环能稳住小火炖煮/保温。②市场落点=中亚/俄罗斯买家最吃"稳火炖煮"（粥/酱汁/保温），帮客户在货架前把"低火稳、粥不糊"讲清楚→终端信服→促单多返单。③下单可锁=向工厂要 sensor layout 与 simmer test 数据，引导以规格书为准；产品档案无 NTC 探头型号/温度点具体数值，正文不写任何具体参数。④合规=促单导向，不写退货/索赔/防厂/算账/认证/付款/FOB 到门价/噪音；铁律二自检不把问题揽到自家头上。
   - 状态：**✅ 已上线（2026-12-22）**。雪姐明确批准「发布」；草稿留档 `drafts/2026-12-22-article-temperature-control-sensor.md`；正文 199 词 / Title 57 / Desc 150 / BLUF 48，站卖家一边、铁律二自检合规。封面 scene_kettle_breakfast.jpg（烧水壶保温场景）；线上 article-temperature-control-sensor.html 200，sitemap 49 条、llms 含导读+问法；commit 见工作记录，IndexNow 与 GSC Inspection 已提交。
 
+- [~] **红外电陶炉怎么控温：加热盘的热惯性与稳火慢炖，终端三问怎么答**（草稿已出待审：article-infrared-temperature-control；2026-12-24 手动补池并出稿，防 20:00 自动任务重复）
+  - 对应空白：已上线 `article-infrared-cooker-technology` 讲"热从哪来"（电热元件加热陶瓷玻璃→辐射进锅底）、`article-temperature-control-sensor` 讲电磁炉"温度怎么测、怎么反馈稳住小火"——**无一篇讲红外电陶炉自己的温控方式与热惯性**。三块互补：红外发热原理 / 电磁测温闭环 / 红外温控与适用场景，不撞车。
+  - 素材（WorkBuddy 拟，站卖家一边、Vortix 同时供电磁与电陶两条线）：①原理=红外炉的加热盘热惯性较大，靠温度反馈调节加热功率、而不是频繁大幅通断，温度变化更平缓；不编具体探头型号/温度点/功率数值，产品档案无则引导以规格书为准。②市场落点=中亚/俄罗斯/东南亚/非洲的慢炖、煲汤、保温、砂锅/陶锅/圆底锅场景，热惯性让红外炉"升温稍慢但稳、不挑锅"，帮客户把红外的稳火慢炖讲成终端下单理由→多返单。③下单可锁=向工厂要温控方式、加热盘规格、慢炖/保温测试资料，功率/控制方式/机身色/logo/包装可定制范围以报价单为准。④合规=促单导向，不写退货/索赔/防厂/算账/认证/付款/FOB 到门价/噪音；铁律二自检不把问题揽到自家头上。
+  - 状态：**[~] 草稿已出待审（2026-12-24 19:5x 手动产出）**，文件 `drafts/2026-12-24-article-infrared-temperature-control.md`；Title58/Desc140/BLUF34/正文192词全过，站卖家一边、铁律二自检合规。**未上线，须雪姐明确批准才发布**；20:00 自动任务应跳过（无 [ ] 项）。
+
+- [x] **半桥电磁炉采购总览：half bridge 在货架上意味着什么、按市场配哪些机型、下单锁什么**（已上线：article-half-bridge-induction-cooker；2026-12-24 雪姐「先发第1个」明确批准）
+  - 对应词：`half bridge`（近90天曝光 26，全站第一大词）/ `half bridge induction cooker` / `half bridge induction heating appliance`（3）。填补主词落地页偏电路原理、缺采购视角总览的空白，并把已上线三篇半桥文内链成簇。
+  - 角度区隔：已上线 `article-half-bridge-single-vs-dual`（单双炉选型）、`article-half-bridge-circuit-explained`（电路拓扑本体）、`article-half-bridge-dual`（双炉满功率论证）；本篇专讲采购总览与货结构决策，不重复。
+  - 合规：站卖家一边（帮客户一次进对货→终端成交→多返单）；不写退货/索赔/防厂/算账/认证/付款/FOB 到门价/噪音；参数均出自产品档案，交期不写数字。
+  - 状态：**✅ 已上线（2026-12-24）**。雪姐明确批准「先发第1个」；草稿留档 `drafts/2026-12-24-article-half-bridge-induction-cooker.md`；Title58 / Desc133 / BLUF41 / 正文192词全过，站卖家一边、铁律二自检合规。线上 `article-half-bridge-induction-cooker.html` 200，sitemap 51 条、llms 含导读+问法。
+- [~] **不稳电压市场的半桥电磁炉：低反向电压应力与柔和开关带来的选货理由、下单锁哪些测试**（草稿已出待审：article-half-bridge-voltage-swings；2026-12-24 雪姐半桥扩曝光指定方向）
+  - 对应词：`half bridge` 词族 + 中亚/俄罗斯/非洲不稳电压与发电机供电选货意图；`llms.txt` 已载半桥耐电压波动原理但无专文落地。
+  - 角度区隔：已上线 `article-half-bridge-circuit-explained`（电路拓扑是什么）、`pain-voltage-spike`（尖峰防护）、`pain-generator-power`（发电机容量匹配）；本篇只讲半桥拓扑对电网波动的适应性及采购锁定项（低火测试/双炉满载测试/四项保护）。
+  - 合规：站卖家一边；不写退货/索赔/防厂/算账/认证/付款/FOB 到门价；不写具体电压上下限，引导以 model spec / quote 为准。
+  - 状态：**[~] 草稿已出待审（2026-12-24 20:4x）**，文件 `drafts/2026-12-24-article-half-bridge-voltage-swings.md`；Title56 / Desc147 / BLUF34 / 正文196词全过。**未上线，须雪姐明确批准才发布**。
+
 ## 写作计划（6 周，每周一自动化上线；之后循环补充 A–E 剩余项）
 - **W1** ✅ pain-oem-brand（已上线）；pain-nigeria-soncap 已删除（2026-08-27 雪姐判定废话）
 - **W2** ✅ 电压/频率适配 (pain-voltage-frequency，含 FAQ 结构化数据) — 已上线；pain-kenya-pvoc 已删除（2026-08-27 雪姐判定废话）

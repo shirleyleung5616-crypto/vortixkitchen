@@ -19,8 +19,8 @@ ROOT = os.path.dirname(HERE)
 
 WA_NUMBER = "8613790093901"
 EMAIL = "Shirley20193@163.com"
-DATE_ISO = "2026-12-23"
-DATE_HUMAN = "Dec 23, 2026"
+DATE_ISO = "2026-12-24"
+DATE_HUMAN = "Dec 24, 2026"
 
 # Series order used on the blog index.
 SERIES = [
@@ -1305,6 +1305,35 @@ ARTICLES = [
             ("Can induction and infrared cookers share the same OEM branding?", "Yes. Vortix produces both lines and applies your logo, body colour, packaging and function settings across them so the range reads as one series."),
             ("Do I have to order the same quantity of each type?", "Standard models start at MOQ 100 units, and mixed models in one container are welcome. Confirm the exact mix and lead time on the quote."),
             ("What stays consistent across my two lines?", "Both carry a 1-year warranty and four standard safety protections - overheat, overvoltage, auto-shutoff and child lock - alongside your aligned logo and carton artwork."),
+        ],
+    },
+    {
+        "slug": "article-half-bridge-induction-cooker",
+        "series": "buying",
+        "cat": "BUYING DECISION",
+        "footer_label": "Half-Bridge Buying",
+        "image": "scene_stirfry_shrimp.jpg",
+        "readtime": "2 min read",
+        "title": "Half-Bridge Induction Cookers: What Importers Should Stock",
+        "description": "Half bridge is a power circuit, not a badge. See what it changes for simmer, dual hobs and voltage swings, and which models to stock.",
+        "excerpt": "Half bridge is a power circuit, not a badge. See what it changes for simmer, dual hobs and voltage swings, and which models to stock.",
+        "related": ["article-half-bridge-circuit-explained", "article-half-bridge-single-vs-dual", "article-half-bridge-dual"],
+        "cta_title": "Want the circuit spec and full-load test for the half-bridge models that fit your market?",
+        "cta_text": "Message Vortix on WhatsApp (+86 13790093901) or email Shirley20193@163.com - we will propose the right single and dual burner mix.",
+        "wa_text": "Hi Vortix Kitchen, I'm an importer. Which half-bridge induction cooker models fit my market, and can you send the circuit spec and full-load test?",
+        "mail_subject": "Half-bridge induction cooker models for my market",
+        "mail_body": "Hi Vortix Kitchen, please propose the half-bridge induction cooker models that fit my market and send the circuit spec, simmer test and dual-hob full-load test, with wattage band and OEM options confirmed on the quote.",
+        "body": """<p>Buyers see "half bridge" on spec sheets and call it a premium feature. What matters is simpler: steady low heat, two hobs at full power together, and calm behaviour on a shaky supply.</p>
+<h2>What does half bridge change on the shelf?</h2>
+<p>Two IGBTs drive an LC resonant tank, and frequency control adjusts power smoothly instead of pulsing on and off. Low heat stays low for porridge and stews, and a dual cooker keeps both burners at rated wattage rather than sharing one circuit.</p>
+<h2>Which models should you put under this spec?</h2>
+<p>Match the topology to how your market cooks. Central Asia and Russia reward a steady simmer for family pots; Southeast Asia wants fast stir-fry response; Africa mixes home and foodservice lines. Our induction range spans 1800W to 5000W in single and double burners, with logo, body colour, wattage band and cartons built to your label.</p>
+<h2>What to confirm before you order?</h2>
+<p>Ask for the circuit spec, a simmer test and a dual-hob full-load test, then lock the four standard safety protections - overheat, overvoltage, auto-shutoff, child lock - on your quote. Standard models start at MOQ 100 units.</p>""",
+        "faq": [
+            ("Is half bridge just a marketing label?", "No. It names the power circuit - two IGBTs, an LC resonant tank and frequency control - behind steady low heat and full dual-hob output."),
+            ("Do I need half bridge on every cooker I stock?", "Match it to what sells: steady simmer or two full-power hobs. Ask us for the circuit spec of each model in your mix so the range fits your buyers."),
+            ("What can Vortix customise on a half-bridge model?", "Logo, body colour, carton artwork, wattage band and function settings, with MOQ from 100 units and our four standard safety protections; exact specs are confirmed on the quote."),
         ],
     },
 ]
