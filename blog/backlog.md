@@ -141,11 +141,17 @@
   - 角度区隔：已上线 `article-half-bridge-single-vs-dual`（单双炉选型）、`article-half-bridge-circuit-explained`（电路拓扑本体）、`article-half-bridge-dual`（双炉满功率论证）；本篇专讲采购总览与货结构决策，不重复。
   - 合规：站卖家一边（帮客户一次进对货→终端成交→多返单）；不写退货/索赔/防厂/算账/认证/付款/FOB 到门价/噪音；参数均出自产品档案，交期不写数字。
   - 状态：**✅ 已上线（2026-12-24）**。雪姐明确批准「先发第1个」；草稿留档 `drafts/2026-12-24-article-half-bridge-induction-cooker.md`；Title58 / Desc133 / BLUF41 / 正文192词全过，站卖家一边、铁律二自检合规。线上 `article-half-bridge-induction-cooker.html` 200，sitemap 51 条、llms 含导读+问法。
-- [~] **不稳电压市场的半桥电磁炉：低反向电压应力与柔和开关带来的选货理由、下单锁哪些测试**（草稿已出待审：article-half-bridge-voltage-swings；2026-12-24 雪姐半桥扩曝光指定方向）
+- [x] **不稳电压市场的半桥电磁炉：低反向电压应力与柔和开关带来的选货理由、下单锁哪些测试**（已上线：article-half-bridge-voltage-swings；2026-12-25 雪姐明确批准「发这个」）
   - 对应词：`half bridge` 词族 + 中亚/俄罗斯/非洲不稳电压与发电机供电选货意图；`llms.txt` 已载半桥耐电压波动原理但无专文落地。
   - 角度区隔：已上线 `article-half-bridge-circuit-explained`（电路拓扑是什么）、`pain-voltage-spike`（尖峰防护）、`pain-generator-power`（发电机容量匹配）；本篇只讲半桥拓扑对电网波动的适应性及采购锁定项（低火测试/双炉满载测试/四项保护）。
   - 合规：站卖家一边；不写退货/索赔/防厂/算账/认证/付款/FOB 到门价；不写具体电压上下限，引导以 model spec / quote 为准。
-  - 状态：**[~] 草稿已出待审（2026-12-24 20:4x）**，文件 `drafts/2026-12-24-article-half-bridge-voltage-swings.md`；Title56 / Desc147 / BLUF34 / 正文196词全过。**未上线，须雪姐明确批准才发布**。
+  - 状态：**✅ 已上线（2026-12-25）**。雪姐明确批准「发这个」；草稿留档 `drafts/2026-12-24-article-half-bridge-voltage-swings.md`；Title56 / Desc147 / BLUF34 / 正文196词全过，站卖家一边、铁律二自检合规。线上 `article-half-bridge-voltage-swings.html` 200，sitemap 52 条、llms 含导读+问法。
+
+- [~] **半桥电磁炉终端 30 秒话术：把技术规格翻成经销商可照读的三句成交理由**（草稿已出待审：article-half-bridge-dealer-pitch；2026-12-25 补池，延续雪姐「half-bridge 写关于这类的文章，增加曝光」方向）
+  - 对应词：`half bridge`（近90天曝光 26，全站第一大词）。填补"半桥技术文/采购总览都有、缺经销商柜台话术"的空白，与已上线 `article-induction-vs-infrared-sell-sheet`（炉型对比话术）主题不同。
+  - 角度区隔：已上线 `article-half-bridge-induction-cooker`（采购总览）、`article-half-bridge-circuit-explained`（电路原理）、`article-half-bridge-single-vs-dual`（单双炉选型）、`article-half-bridge-dual`（双炉满功率）、待审 `article-half-bridge-voltage-swings`（不稳电压选货）；本篇只给经销商逐字可念的三句话 + 柜台卡/WhatsApp 目录落地。
+  - 合规：站卖家一边（帮客户把半桥卖点讲到终端成交→多返单）；不写退货/索赔/防厂/算账/认证/付款/FOB 到门价/噪音；不编参数，以 model spec / quote 为准。
+  - 状态：**[~] 草稿已出待审（2026-12-25 19:1x）**，文件 `drafts/2026-12-25-article-half-bridge-dealer-pitch.md`；Title56 / Desc153 / BLUF38 / 正文183词全过。**未上线，须雪姐明确批准才发布**。
 
 ## 写作计划（6 周，每周一自动化上线；之后循环补充 A–E 剩余项）
 - **W1** ✅ pain-oem-brand（已上线）；pain-nigeria-soncap 已删除（2026-08-27 雪姐判定废话）

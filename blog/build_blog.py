@@ -19,8 +19,8 @@ ROOT = os.path.dirname(HERE)
 
 WA_NUMBER = "8613790093901"
 EMAIL = "Shirley20193@163.com"
-DATE_ISO = "2026-12-24"
-DATE_HUMAN = "Dec 24, 2026"
+DATE_ISO = "2026-12-25"
+DATE_HUMAN = "Dec 25, 2026"
 
 # Series order used on the blog index.
 SERIES = [
@@ -1334,6 +1334,35 @@ ARTICLES = [
             ("Is half bridge just a marketing label?", "No. It names the power circuit - two IGBTs, an LC resonant tank and frequency control - behind steady low heat and full dual-hob output."),
             ("Do I need half bridge on every cooker I stock?", "Match it to what sells: steady simmer or two full-power hobs. Ask us for the circuit spec of each model in your mix so the range fits your buyers."),
             ("What can Vortix customise on a half-bridge model?", "Logo, body colour, carton artwork, wattage band and function settings, with MOQ from 100 units and our four standard safety protections; exact specs are confirmed on the quote."),
+        ],
+    },
+    {
+        "slug": "article-half-bridge-voltage-swings",
+        "series": "buying",
+        "cat": "BUYING DECISION",
+        "footer_label": "Half-Bridge Voltage",
+        "image": "Place_this_exact_double_burner_2026-08-26T06-10-06.png",
+        "readtime": "2 min read",
+        "title": "Half-Bridge Induction Cookers for Unstable Power Markets",
+        "description": "Grid swings and generator supply are normal in many markets. See why half bridge handles them more calmly and which specs to lock before you order.",
+        "excerpt": "Grid swings and generator supply are normal in many markets. See why half bridge handles them more calmly and which specs to lock before you order.",
+        "related": ["article-half-bridge-induction-cooker", "article-half-bridge-circuit-explained", "pain-voltage-spike"],
+        "cta_title": "Need the voltage range and low-heat test for a model bound for your grid?",
+        "cta_text": "Message Vortix on WhatsApp (+86 13790093901) or email Shirley20193@163.com - we will match the cooker spec to your market.",
+        "wa_text": "Hi Vortix Kitchen, I'm an importer. Can you send the voltage range and low-heat test for a half-bridge induction cooker bound for my grid?",
+        "mail_subject": "Half-bridge induction cooker voltage range and low-heat test",
+        "mail_body": "Hi Vortix Kitchen, please send the voltage range, protection set, low-heat simmer test and dual-hob full-load test for the half-bridge induction cooker models suited to my market, with final specs confirmed on the quote.",
+        "body": """<p>In Central Asia, Russia and Africa, buyers often cook on a grid that dips at peak hours or on a generator. The cooker you stock has to stay usable through those swings.</p>
+<h2>Why does half bridge handle voltage swings better?</h2>
+<p>Each IGBT blocks a lower reverse voltage and switches more gently than in a single-ended circuit, while frequency control adjusts power continuously. That is why a half-bridge cooker tolerates supply swings better and keeps a steady simmer instead of cycling on and off.</p>
+<h2>What should importers lock on the spec?</h2>
+<p>Confirm the voltage range of the exact model, the overvoltage and overheat protections, and a low-heat test at the low end of your local supply. On dual-hob models, check full-load operation on both burners at that same voltage. Our four standard protections - overheat, overvoltage, auto-shutoff and child lock - are built in; exact voltage figures come on the model spec and quote.</p>
+<h2>How does this help the sale?</h2>
+<p>Give dealers one plain line: this cooker holds steady heat even when the supply moves. Pair it with a wattage band matched to local cookware and cooking habits, and the model earns repeat orders.</p>""",
+        "faq": [
+            ("Does a half-bridge cooker need a voltage stabiliser?", "It tolerates supply swings better than a single-ended circuit, but confirm the model's stated voltage range and protection set for your market; a stabiliser is a local installation decision."),
+            ("Which protections come standard?", "Overheat, overvoltage, auto-shutoff and child lock are our four standard safety protections; confirm the exact voltage range of the model on its spec sheet."),
+            ("What test should I ask for before ordering?", "Ask for a low-heat simmer test and a dual-hob full-load test at the low end of your local supply voltage, with figures confirmed on the quote."),
         ],
     },
 ]
