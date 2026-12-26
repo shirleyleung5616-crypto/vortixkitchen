@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IGBT Half Bridge: How Two Switches Share the Load | Vortix Kitchen</title>
+    <meta name="description" content="Two IGBTs alternate in a half-bridge induction cooker. See how they split voltage stress, why that supports steady power, and what to check on the spec.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="blog.css">
+    <link rel="canonical" href="https://vortixkitchen.com/blog/article-igbt-half-bridge.html">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="IGBT Half Bridge: How Two Switches Share the Load">
+    <meta property="og:description" content="Two IGBTs alternate in a half-bridge induction cooker. See how they split voltage stress, why that supports steady power, and what to check on the spec.">
+    <meta property="og:image" content="https://vortixkitchen.com/product_images/Place_this_exact_double_burner_2026-08-26T06-10-06.png">
+    <meta property="og:url" content="https://vortixkitchen.com/blog/article-igbt-half-bridge.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "IGBT Half Bridge: How Two Switches Share the Load",
+  "description": "Two IGBTs alternate in a half-bridge induction cooker. See how they split voltage stress, why that supports steady power, and what to check on the spec.",
+  "image": "https://vortixkitchen.com/product_images/Place_this_exact_double_burner_2026-08-26T06-10-06.png",
+  "datePublished": "2026-12-26",
+  "dateModified": "2026-12-26",
+  "author": {
+    "@type": "Organization",
+    "name": "Vortix Kitchen"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Foshan Vortix Co., LTD",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://vortixkitchen.com/product_images/Place_this_exact_double_burner_2026-08-26T06-10-06.png"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://vortixkitchen.com/blog/article-igbt-half-bridge.html"
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What does the IGBT do in an induction cooker?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It is the switch that rapidly turns coil current on and off to create the changing magnetic field; in a half bridge, two IGBTs alternate that job."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why two IGBTs instead of one?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Each blocks a lower reverse voltage and switches more gently, giving the circuit more headroom for steady power and supply swings."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should I ask before ordering?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ask for the IGBT rating, cooling build and full-load test of the exact model, plus the four standard safety protections; exact figures are confirmed on the model spec and quote."
+      }
+    }
+  ]
+}
+    </script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">
+                <div class="logo-icon">V</div>
+                <div class="logo-text">Vortix<span>Kitchen</span></div>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../index.html#products">Products</a></li>
+                <li><a href="../index.html#quality">Quality</a></li>
+                <li><a href="../index.html#oem">OEM/ODM</a></li>
+                <li><a href="index.html" class="active">Blog</a></li>
+                <li><a href="../index.html#contact" class="nav-cta">Get Quote</a></li>
+            </ul>
+            <div class="mobile-toggle"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <section class="article-header">
+        <div class="wrap">
+            <span class="cat">BUYING DECISION</span>
+            <h1>IGBT Half Bridge: How Two Switches Share the Load</h1>
+            <div class="meta"><span>📅 Dec 26, 2026</span><span>⏱ 2 min read</span><span>✍️ Vortix Kitchen</span></div>
+        </div>
+    </section>
+    <img class="article-cover" src="../product_images/Place_this_exact_double_burner_2026-08-26T06-10-06.png" alt="IGBT Half Bridge: How Two Switches Share the Load">
+
+    <article class="article-body">
+<p>On a spec sheet, "half bridge" often means little more than two IGBTs. Knowing what those two switches actually do helps you judge whether a cooker is built for steady, continuous cooking.</p>
+<h2>How do the two IGBTs share the work?</h2>
+<p>One IGBT connects the coil to the supply rail while the other connects it to the return, alternating at high frequency. Together they drive the resonant tank that heats the pan; neither switch carries the full bus voltage on its own.</p>
+<h2>Why does lower voltage stress matter?</h2>
+<p>Because each IGBT blocks only part of the rail voltage and switches more gently, the components run with more headroom. That headroom is what lets a half-bridge design hold steady power across a wide cooking range and behave calmly on unstable supply.</p>
+<h2>What should you confirm on the spec?</h2>
+<p>Ask for the IGBT rating, the cooling build and the full-load test of the model you plan to stock, then lock the four standard safety protections on your quote. Exact device figures come on the model spec, not on a generic catalogue.</p>
+
+        <div class="article-cta">
+            <div class="cta-box">
+                <h3>Want the IGBT and cooling spec for the half-bridge models that fit your market?</h3>
+                <p>Message Vortix on WhatsApp (+86 13790093901) or email Shirley20193@163.com - we will send the model spec and confirm details on the quote.</p>
+                <div class="cta-actions">
+                    <a class="btn-wa" href="https://wa.me/8613790093901?text=Hi%20Vortix%20Kitchen%2C%20I%27m%20an%20importer.%20Can%20you%20send%20the%20IGBT%20and%20cooling%20spec%20for%20the%20half-bridge%20induction%20cooker%20models%20that%20fit%20my%20market%3F">💬 WhatsApp Us</a>
+                    <a class="btn-mail" href="mailto:Shirley20193@163.com?subject=IGBT%20half%20bridge%20specification%20and%20cooling%20build&body=Hi%20Vortix%20Kitchen%2C%20please%20send%20the%20IGBT%20rating%2C%20cooling%20build%20and%20full-load%20test%20of%20the%20half-bridge%20induction%20cooker%20models%20suited%20to%20my%20market%2C%20together%20with%20the%20four%20standard%20safety%20protections%3B%20final%20specs%20confirmed%20on%20the%20quote.">✉️ Email Us</a>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <section class="related">
+        <h3 class="section-title">More guides for importers</h3>
+        <div class="related-grid">
+            <a class="article-card" href="article-half-bridge-circuit-explained.html">
+                <img class="thumb" src="../product_images/Place_this_exact_double_burner_2026-08-26T06-10-06.png" alt="How a Half-Bridge Circuit Works — And Why It Matters">
+                <span class="card-cat">BUYING DECISION</span>
+                <h3>How a Half-Bridge Circuit Works — And Why It Matters</h3>
+                <div class="card-meta"><span>📅 Dec 26, 2026</span><span>⏱ 2 min read</span></div>
+            </a>
+            <a class="article-card" href="article-half-bridge-voltage-swings.html">
+                <img class="thumb" src="../product_images/Place_this_exact_double_burner_2026-08-26T06-10-06.png" alt="Half-Bridge Induction Cookers for Unstable Power Markets">
+                <span class="card-cat">BUYING DECISION</span>
+                <h3>Half-Bridge Induction Cookers for Unstable Power Markets</h3>
+                <div class="card-meta"><span>📅 Dec 26, 2026</span><span>⏱ 2 min read</span></div>
+            </a>
+            <a class="article-card" href="pain-igbt-overheat.html">
+                <img class="thumb" src="../product_images/page9_img2.jpeg" alt="Cookers Shut Down Mid-Service — Why a Weak IGBT Kills Sales in Hot Kitchens">
+                <span class="card-cat">RELIABILITY</span>
+                <h3>Cookers Shut Down Mid-Service — Why a Weak IGBT Kills Sales in Hot Kitchens</h3>
+                <div class="card-meta"><span>📅 Dec 26, 2026</span><span>⏱ 2 min read</span></div>
+            </a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <span class="logo-text">Vortix<span>Kitchen</span></span>
+                <p>Professional induction cooker and infrared cooker manufacturer based in Foshan, China. Delivering quality kitchen appliances to global partners since 2010.</p>
+                <div class="footer-social">
+                    <a href="https://wa.me/8613790093901" class="social-link" title="WhatsApp">&#128172;</a>
+                    <a href="mailto:Shirley20193@163.com" class="social-link" title="Email">&#9993;</a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h4>Articles</h4>
+                <ul class="footer-links">
+                    <li><a href="pain-dead-on-arrival.html">Dead on Arrival</a></li>
+                    <li><a href="pain-cracked-glass.html">Cracked Glass</a></li>
+                    <li><a href="pain-slow-heating.html">Slow Heating</a></li>
+                    <li><a href="pain-igbt-overheat.html">IGBT Overheat</a></li>
+                    <li><a href="pain-dusty-fan.html">Dusty Fan</a></li>
+                    <li><a href="pain-voltage-spike.html">Voltage Spikes</a></li>
+                    <li><a href="pain-cooling-fans.html">Cooling Fans</a></li>
+                    <li><a href="pain-insect-proof.html">Insect-Proof</a></li>
+                    <li><a href="article-induction-vs-infrared.html">Induction vs Infrared</a></li>
+                    <li><a href="article-product-showcase.html">Commercial Range</a></li>
+                    <li><a href="article-cookware-magnetism.html">Cookware Complaints</a></li>
+                    <li><a href="article-switch-from-gas.html">Gas to Induction</a></li>
+                    <li><a href="pain-oem-brand.html">Launch Your Brand</a></li>
+                    <li><a href="pain-voltage-frequency.html">Voltage Match</a></li>
+                    <li><a href="pain-kazakhstan-eac.html">Kazakhstan EAC</a></li>
+                    <li><a href="pain-moq-container-loading.html">MOQ & Container Load</a></li>
+                    <li><a href="pain-oem-vs-odm.html">OEM vs ODM</a></li>
+                    <li><a href="pain-production-scheduling.html">Lead Time & Capacity</a></li>
+                    <li><a href="pain-spare-parts-pool.html">Spare Parts Pool</a></li>
+                    <li><a href="pain-commercial-vs-home.html">Commercial Grade</a></li>
+                    <li><a href="pain-high-altitude.html">High-Altitude</a></li>
+                    <li><a href="pain-commercial-power.html">Commercial Power</a></li>
+                    <li><a href="pain-induction-cookware-myth.html">Cooktop Type Myth</a></li>
+                    <li><a href="pain-bom-substitution.html">BOM Swap Risk</a></li>
+                    <li><a href="pain-warranty-math.html">Warranty Math</a></li>
+                    <li><a href="pain-season-timing.html">Season Timing</a></li>
+                    <li><a href="pain-generator-power.html">Generator Power</a></li>
+                    <li><a href="pain-cold-climate.html">Cold-Climate Shipping</a></li>
+                    <li><a href="pain-induction-vs-lpg-cost.html">Induction vs LPG Cost</a></li>
+                    <li><a href="pain-private-label-mixup.html">Private-Label Mix-Up</a></li>
+                    <li><a href="pain-radiation-fear.html">Radiation Fear</a></li>
+                    <li><a href="pain-reorder-stockout.html">Reorder Stockout</a></li>
+                    <li><a href="pain-retail-demo-fail.html">Retail Demo Fail</a></li>
+                    <li><a href="article-half-bridge-dual.html">Half-Bridge Dual Cooker</a></li>
+                    <li><a href="article-exclusive-feature-premium.html">Exclusive Feature Premium</a></li>
+                    <li><a href="article-half-bridge-single-vs-dual.html">Half-Bridge Single vs Dual</a></li>
+                    <li><a href="article-market-fit-stocking.html">Stock by Market</a></li>
+                    <li><a href="article-retail-packaging-sell.html">Retail Packaging</a></li>
+                    <li><a href="article-half-bridge-circuit-explained.html">Half-Bridge Circuit</a></li>
+                    <li><a href="pain-pan-fit.html">Pan Fit</a></li>
+                    <li><a href="article-built-in-vs-countertop.html">Built-In vs Countertop</a></li>
+                    <li><a href="article-control-panel-market.html">Control Panel</a></li>
+                    <li><a href="article-portable-induction-range.html">Portable Range</a></li>
+                    <li><a href="article-induction-vs-infrared-sell-sheet.html">Induction vs Infrared Sheet</a></li>
+                    <li><a href="article-infrared-cooker-technology.html">Infrared Tech</a></li>
+                    <li><a href="article-induction-heating-principle.html">Induction Heating</a></li>
+                    <li><a href="article-temperature-control-sensor.html">Steady Simmer</a></li>
+                    <li><a href="article-oem-dual-line-branding.html">Unified OEM Shelf</a></li>
+                    <li><a href="article-half-bridge-induction-cooker.html">Half-Bridge Buying</a></li>
+                    <li><a href="article-half-bridge-voltage-swings.html">Half-Bridge Voltage</a></li>
+                    <li><a href="article-igbt-half-bridge.html">IGBT Half Bridge</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Company</h4>
+                <ul class="footer-links">
+                    <li><a href="../index.html#quality">About Us</a></li>
+                    <li><a href="../index.html#oem">OEM/ODM</a></li>
+                    <li><a href="../index.html#contact">Factory Tour</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Contact</h4>
+                <ul class="footer-links">
+                    <li><a href="mailto:Shirley20193@163.com">Shirley20193@163.com</a></li>
+                    <li><a href="https://wa.me/8613790093901">WhatsApp: +86 137 9009 3901</a></li>
+                    <li><a href="../index.html#contact">Foshan, Guangdong, China</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Foshan Vortix Co., LTD. All Rights Reserved. | Professional Kitchen Appliance Manufacturer</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/8613790093901" target="_blank" class="whatsapp-float" title="Chat on WhatsApp">&#128172;</a>
+</body>
+</html>

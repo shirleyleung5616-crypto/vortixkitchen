@@ -19,8 +19,8 @@ ROOT = os.path.dirname(HERE)
 
 WA_NUMBER = "8613790093901"
 EMAIL = "Shirley20193@163.com"
-DATE_ISO = "2026-12-25"
-DATE_HUMAN = "Dec 25, 2026"
+DATE_ISO = "2026-12-26"
+DATE_HUMAN = "Dec 26, 2026"
 
 # Series order used on the blog index.
 SERIES = [
@@ -1363,6 +1363,35 @@ ARTICLES = [
             ("Does a half-bridge cooker need a voltage stabiliser?", "It tolerates supply swings better than a single-ended circuit, but confirm the model's stated voltage range and protection set for your market; a stabiliser is a local installation decision."),
             ("Which protections come standard?", "Overheat, overvoltage, auto-shutoff and child lock are our four standard safety protections; confirm the exact voltage range of the model on its spec sheet."),
             ("What test should I ask for before ordering?", "Ask for a low-heat simmer test and a dual-hob full-load test at the low end of your local supply voltage, with figures confirmed on the quote."),
+        ],
+    },
+    {
+        "slug": "article-igbt-half-bridge",
+        "series": "buying",
+        "cat": "BUYING DECISION",
+        "footer_label": "IGBT Half Bridge",
+        "image": "Place_this_exact_double_burner_2026-08-26T06-10-06.png",
+        "readtime": "2 min read",
+        "title": "IGBT Half Bridge: How Two Switches Share the Load",
+        "description": "Two IGBTs alternate in a half-bridge induction cooker. See how they split voltage stress, why that supports steady power, and what to check on the spec.",
+        "excerpt": "Two IGBTs alternate in a half-bridge induction cooker. See how they split voltage stress, why that supports steady power, and what to check on the spec.",
+        "related": ["article-half-bridge-circuit-explained", "article-half-bridge-voltage-swings", "pain-igbt-overheat"],
+        "cta_title": "Want the IGBT and cooling spec for the half-bridge models that fit your market?",
+        "cta_text": "Message Vortix on WhatsApp (+86 13790093901) or email Shirley20193@163.com - we will send the model spec and confirm details on the quote.",
+        "wa_text": "Hi Vortix Kitchen, I'm an importer. Can you send the IGBT and cooling spec for the half-bridge induction cooker models that fit my market?",
+        "mail_subject": "IGBT half bridge specification and cooling build",
+        "mail_body": "Hi Vortix Kitchen, please send the IGBT rating, cooling build and full-load test of the half-bridge induction cooker models suited to my market, together with the four standard safety protections; final specs confirmed on the quote.",
+        "body": """<p>On a spec sheet, "half bridge" often means little more than two IGBTs. Knowing what those two switches actually do helps you judge whether a cooker is built for steady, continuous cooking.</p>
+<h2>How do the two IGBTs share the work?</h2>
+<p>One IGBT connects the coil to the supply rail while the other connects it to the return, alternating at high frequency. Together they drive the resonant tank that heats the pan; neither switch carries the full bus voltage on its own.</p>
+<h2>Why does lower voltage stress matter?</h2>
+<p>Because each IGBT blocks only part of the rail voltage and switches more gently, the components run with more headroom. That headroom is what lets a half-bridge design hold steady power across a wide cooking range and behave calmly on unstable supply.</p>
+<h2>What should you confirm on the spec?</h2>
+<p>Ask for the IGBT rating, the cooling build and the full-load test of the model you plan to stock, then lock the four standard safety protections on your quote. Exact device figures come on the model spec, not on a generic catalogue.</p>""",
+        "faq": [
+            ("What does the IGBT do in an induction cooker?", "It is the switch that rapidly turns coil current on and off to create the changing magnetic field; in a half bridge, two IGBTs alternate that job."),
+            ("Why two IGBTs instead of one?", "Each blocks a lower reverse voltage and switches more gently, giving the circuit more headroom for steady power and supply swings."),
+            ("What should I ask before ordering?", "Ask for the IGBT rating, cooling build and full-load test of the exact model, plus the four standard safety protections; exact figures are confirmed on the model spec and quote."),
         ],
     },
 ]

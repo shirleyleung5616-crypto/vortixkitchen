@@ -153,6 +153,12 @@
   - 合规：站卖家一边（帮客户把半桥卖点讲到终端成交→多返单）；不写退货/索赔/防厂/算账/认证/付款/FOB 到门价/噪音；不编参数，以 model spec / quote 为准。
   - 状态：**[~] 草稿已出待审（2026-12-25 19:1x）**，文件 `drafts/2026-12-25-article-half-bridge-dealer-pitch.md`；Title56 / Desc153 / BLUF38 / 正文183词全过。**未上线，须雪姐明确批准才发布**。
 
+- [x] **IGBT 半桥：两只 IGBT 怎么分担负载与电压应力，下单该确认哪些器件规格**（已上线：article-igbt-half-bridge；2026-12-26 雪姐明确批准「发这个」）
+  - 对应词：`igbt half bridge`（累计曝光 2，精确词落地页）/ `half bridge` 31 / `half bridge circuit` 5 / `half-bridge` 2，半桥词族合计 43。
+  - 角度区隔：已上线 `article-half-bridge-circuit-explained`（整体拓扑：两只 IGBT + LC 谐振 + 频率调功）、`article-half-bridge-voltage-swings`（不稳电压市场选货与测试锁定）、`article-half-bridge-induction-cooker`（采购总览）、`pain-igbt-overheat`（IGBT 过热与风扇散热配置）；本篇专讲两只 IGBT 交替导通与电压应力这一器件层面，不重复测试方法或风扇配置。
+  - 合规：站卖家一边（帮客户读懂规格书、把器件余量讲成耐用卖点→多返单）；不写退货/索赔/防厂/算账/认证/付款/FOB 到门价/噪音；不编 IGBT 型号与电压电流等级，引导以 model spec / quote 为准。
+  - 状态：**✅ 已上线（2026-12-26）**。雪姐明确批准「发这个」；草稿留档 `drafts/2026-12-26-article-igbt-half-bridge.md`；Title49 / Desc152 / BLUF37 / 正文181词全过，站卖家一边、铁律二自检合规。线上 `article-igbt-half-bridge.html` 200，sitemap 53 条、llms 含导读+问法。
+
 ## 写作计划（6 周，每周一自动化上线；之后循环补充 A–E 剩余项）
 - **W1** ✅ pain-oem-brand（已上线）；pain-nigeria-soncap 已删除（2026-08-27 雪姐判定废话）
 - **W2** ✅ 电压/频率适配 (pain-voltage-frequency，含 FAQ 结构化数据) — 已上线；pain-kenya-pvoc 已删除（2026-08-27 雪姐判定废话）
