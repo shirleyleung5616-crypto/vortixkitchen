@@ -19,8 +19,8 @@ ROOT = os.path.dirname(HERE)
 
 WA_NUMBER = "8613790093901"
 EMAIL = "Shirley20193@163.com"
-DATE_ISO = "2026-12-26"
-DATE_HUMAN = "Dec 26, 2026"
+DATE_ISO = "2026-12-28"
+DATE_HUMAN = "Dec 28, 2026"
 
 # Series order used on the blog index.
 SERIES = [
@@ -1392,6 +1392,35 @@ ARTICLES = [
             ("What does the IGBT do in an induction cooker?", "It is the switch that rapidly turns coil current on and off to create the changing magnetic field; in a half bridge, two IGBTs alternate that job."),
             ("Why two IGBTs instead of one?", "Each blocks a lower reverse voltage and switches more gently, giving the circuit more headroom for steady power and supply swings."),
             ("What should I ask before ordering?", "Ask for the IGBT rating, cooling build and full-load test of the exact model, plus the four standard safety protections; exact figures are confirmed on the model spec and quote."),
+        ],
+    },
+    {
+        "slug": "article-induction-heating-temperature-control",
+        "series": "buying",
+        "cat": "BUYING DECISION",
+        "footer_label": "Temperature Control",
+        "image": "scene_kettle_breakfast.jpg",
+        "readtime": "2 min read",
+        "title": "Induction Heating Temperature Control: What to Set",
+        "description": "Temperature control is more than a sensor. See how power steps, simmer and warm settings work together, and what to confirm for your market.",
+        "excerpt": "Temperature control is more than a sensor. See how power steps, simmer and warm settings work together, and what to confirm for your market.",
+        "related": ["article-temperature-control-sensor", "article-control-panel-market", "article-half-bridge-induction-cooker"],
+        "cta_title": "Want the low-heat step and warm-hold spec for models bound for your market?",
+        "cta_text": "Message Vortix on WhatsApp (+86 13790093901) or email Shirley20193@163.com - we will match the control settings and confirm details on the quote.",
+        "wa_text": "Hi Vortix Kitchen, I'm an importer. Can you send the low-heat step, warm-hold behaviour and control method of the induction cooker models bound for my market?",
+        "mail_subject": "Induction heating temperature control settings and low-heat spec",
+        "mail_body": "Hi Vortix Kitchen, please send the low-heat power step, warm-hold behaviour and control method of the models suited to my market, together with the four standard safety protections; final temperature figures confirmed on the model spec and quote.",
+        "body": """<p>"Good temperature control" appears on almost every spec sheet, yet it means little until you know how the cooker holds heat at the low end.</p>
+<h2>What actually controls temperature?</h2>
+<p>Frequency shifting sets how much power reaches the coil, while a sensor under the glass reads pan heat and feeds back to the control board. Together they keep a low setting from cycling harshly on and off, so porridge and stews stay at a gentle simmer.</p>
+<h2>Which settings should match your market?</h2>
+<p>Porridge, stews and keep-warm dishes need a stable low step and a warm-hold mode; fast stir-fry markets want a crisp high-power response. Match the preset steps and control layout to local cooking habits rather than shipping one generic programme to every country.</p>
+<h2>What to confirm before ordering?</h2>
+<p>Ask for the low-heat step, the warm-hold behaviour and the control method of the exact model, then lock the four standard safety protections on your quote. Exact temperature figures come on the model spec and quote, not on a generic catalogue.</p>""",
+        "faq": [
+            ("What is induction heating temperature control?", "It is the combination of frequency-based power adjustment, pan-temperature feedback and preset cooking modes that holds a steady heat at the low end."),
+            ("Why does temperature control matter to an importer?", "Because steady low heat and a warm-hold mode sell porridge, stews and keeping food warm; matching the presets to local cooking habits gives dealers a concrete shelf story."),
+            ("What should I confirm on the spec?", "Ask for the low-heat step, warm-hold behaviour and control method of the exact model, plus our four standard safety protections; final figures are confirmed on the model spec and quote."),
         ],
     },
 ]

@@ -159,6 +159,39 @@
   - 合规：站卖家一边（帮客户读懂规格书、把器件余量讲成耐用卖点→多返单）；不写退货/索赔/防厂/算账/认证/付款/FOB 到门价/噪音；不编 IGBT 型号与电压电流等级，引导以 model spec / quote 为准。
   - 状态：**✅ 已上线（2026-12-26）**。雪姐明确批准「发这个」；草稿留档 `drafts/2026-12-26-article-igbt-half-bridge.md`；Title49 / Desc152 / BLUF37 / 正文181词全过，站卖家一边、铁律二自检合规。线上 `article-igbt-half-bridge.html` 200，sitemap 53 条、llms 含导读+问法。
 
+## 2026-12-26 数据驱动补池（雪姐「看哪些有曝光和点击，围绕它多写」指令；按 GSC 全周期实测词群）
+- [~] **半桥输出是什么：高频交流输出与频率调功为什么让低火更稳**（草稿已出待审：`article-half-bridge-output`；2026-12-26 补池）
+  - 对应词：`what is half circuit` 2（排名9）、`what is a half bridge` 1（排名11）、`what is a half bridge output` 1（排名11）、`what is half bride` 1（排名11）——**排名 9–11，全站离首页最近的曝光词群**。
+  - 角度区隔：与电路组成、IGBT 器件分工、双炉满功率、采购总览、不稳电压均不同，本篇专讲「输出」这一可测量层。
+  - 状态：**[~] 草稿已出待审（2026-12-26 09:5x）**，文件 `drafts/2026-12-26-article-half-bridge-output.md`；Title50 / Desc143 / BLUF33 / 正文181词全过；**未上线，须雪姐明确批准才发布**。
+- [~] **单端 vs 半桥电路：入门档与主力档怎么配货、升级理由怎么讲**（草稿已出待审：`article-single-ended-vs-half-bridge`；2026-12-26 补池）
+  - 对应词：`single ended vs half bridge induction heating circuit` 1（排名30，高意图对比词）。
+  - 角度区隔：与单双炉选型、半桥电路本身、IGBT 分工均不同，本篇做两种拓扑的货盘阶梯对比，单端与半桥均正面表述、不自贬入门线。
+  - 状态：**[~] 草稿已出待审（2026-12-26 09:5x）**，文件 `drafts/2026-12-26-article-single-ended-vs-half-bridge.md`；Title60 / Desc142 / BLUF40 / 正文183词全过；**未上线，须雪姐明确批准才发布**。
+- [~] **电磁 vs 电陶哪个更好：锅具/菜式/电网三问判定框架**（草稿已出待审：`article-induction-vs-infrared-which-is-better`；2026-12-26 补池）
+  - 对应词：`induction cooker vs infrared cooker which is better` 1（排名57）、`infrared cooker vs induction cooker which is better` 1（排名54）、`induction cooker vs infrared` 1（排名69）、`difference between induction and infrared cooker` 1（排名52）、`what is the difference between induction cooktop and infrared cooktop` 1（排名74）——词族合计约 57 曝光但主词排名 53.4，用长尾专篇做内链簇推主词。
+  - 角度区隔：`article-induction-vs-infrared` 讲进口商按市场配货、`article-induction-vs-infrared-sell-sheet` 给零售商柜台话术；本篇专答 `which is better` 的三问判定。
+  - 状态：**[~] 草稿已出待审（2026-12-26 09:5x）**，文件 `drafts/2026-12-26-article-induction-vs-infrared-which-is-better.md`；Title56 / Desc145 / BLUF44 / 正文147词全过；**未上线，须雪姐明确批准才发布**。
+
+## 2026-12-28 周度关键词反哺补池（GSC 12-21~12-27 实测；仅本地待写池，未写未发）
+- [ ] **品牌词与采购信任承接：中亚/俄罗斯/东南亚/非洲进口商为什么选 Vortix，从选型号到返单怎么配合**
+  - 对应词：`vortix` 1（排名 50.0）/ `vortix home` 2（排名 51.5），均落首页、0 点击；本周 26 词 / 60 展示 / 0 点击，主矛盾是「搜到但不点、点了不询盘」，需要一个把品牌信任与合作路径讲清的决策页，集中承接品牌词与 WhatsApp/邮件入口。
+  - 角度区隔：与首页全产品线总览不同；与 `pain-oem-vs-odm`（OEM/ODM 定义区别）、`pain-production-scheduling`（排产节点）、`article-market-fit-stocking`（按区域配货）均不撞车。本篇只讲「我方怎么配合客户把一单做成并持续返单」——选型号与打样试锅、统一贴牌与本地语言包装、1 年保修与四项标准保护、MOQ 100 起与一柜混装，具体交期与报价以报价单为准。
+  - 合规：站卖家一边、促成单与长期合作；不写认证/清关、说明书/参数表、付款条款、CIF/DDP 到门价、PO 模板清单，不自曝缺件/色差/断供，不教客户防厂或索赔。数字只用产品资料原文（MOQ 100 / 1 年保修 / 1800W–5000W / 四项标准保护），其余引导 WhatsApp 私聊。英文、≤200 词。
+  - 状态：**[ ] 未勾选、本地待写池**，供每日草稿任务取用；须雪姐明确批准草稿后才可上线。本周期未写草稿、未发布、未推送。
+
+## 2026-12-28 首页边缘长尾词补池（雪姐「找出客户点击的长尾词来展开写 blog」指令）
+> 查实 GSC 全周期 41 个查询词均无点击归因（全站唯一 1 次点击来自 usa 的 `pain-insect-proof.html`、无词归因），故按「排名 8.5–11.5 位、最接近被点击的长尾词」优先落地；排名 ≤11.5 的词簇中仅 `induction heating temperature control` 尚无专页，另补 `half bridge induction heating appliance`（23 位、3 曝光）。
+
+- [x] **电磁炉整机控温设定：功率分段、慢炖/保温档与市场适配**（已上线：`article-induction-heating-temperature-control`；2026-12-28 雪姐明确批准「发」）
+  - 对应词：`induction heating temperature control`（2 曝光、**排名 9.0**，0 点击，全站首页边缘词中唯一无专页者）。
+  - 角度区隔：`article-temperature-control-sensor` 讲传感器测温与反馈闭环原理；本篇讲整机功率分段、预设档位与市场适配，可与传感器文内链成簇。
+  - 状态：**✅ 已上线（2026-12-28）**。雪姐明确批准「发」；草稿留档 `drafts/2026-12-28-article-induction-heating-temperature-control.md`；Title50 / Desc140 / BLUF36 / 正文172词全过，站卖家一边、铁律二自检合规。
+- [~] **半桥电磁炉整机形态与渠道匹配：台式/嵌入式/轻商用怎么配**（草稿已出待审：`article-half-bridge-induction-appliance`；2026-12-28 补池）
+  - 对应词：`half bridge induction heating appliance`（3 曝光、排名 23.0，半桥词族曝光第 3 高，尚无精确词落地页）。
+  - 角度区隔：与单双炉选型、台式嵌入式市场适配、半桥采购总览均不同，本篇专讲半桥整机形态与销售渠道匹配。
+  - 状态：**[~] 草稿已出待审（2026-12-28 21:5x）**，文件 `drafts/2026-12-28-article-half-bridge-induction-appliance.md`；Title55 / Desc148 / BLUF36 / 正文181词全过；**未上线，须雪姐明确批准才发布**。
+
 ## 写作计划（6 周，每周一自动化上线；之后循环补充 A–E 剩余项）
 - **W1** ✅ pain-oem-brand（已上线）；pain-nigeria-soncap 已删除（2026-08-27 雪姐判定废话）
 - **W2** ✅ 电压/频率适配 (pain-voltage-frequency，含 FAQ 结构化数据) — 已上线；pain-kenya-pvoc 已删除（2026-08-27 雪姐判定废话）
