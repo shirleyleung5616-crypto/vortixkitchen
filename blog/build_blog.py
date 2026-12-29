@@ -19,8 +19,8 @@ ROOT = os.path.dirname(HERE)
 
 WA_NUMBER = "8613790093901"
 EMAIL = "Shirley20193@163.com"
-DATE_ISO = "2026-12-28"
-DATE_HUMAN = "Dec 28, 2026"
+DATE_ISO = "2026-12-29"
+DATE_HUMAN = "Dec 29, 2026"
 
 # Series order used on the blog index.
 SERIES = [
@@ -1421,6 +1421,35 @@ ARTICLES = [
             ("What is induction heating temperature control?", "It is the combination of frequency-based power adjustment, pan-temperature feedback and preset cooking modes that holds a steady heat at the low end."),
             ("Why does temperature control matter to an importer?", "Because steady low heat and a warm-hold mode sell porridge, stews and keeping food warm; matching the presets to local cooking habits gives dealers a concrete shelf story."),
             ("What should I confirm on the spec?", "Ask for the low-heat step, warm-hold behaviour and control method of the exact model, plus our four standard safety protections; final figures are confirmed on the model spec and quote."),
+        ],
+    },
+    {
+        "slug": "article-half-bridge-output",
+        "series": "buying",
+        "cat": "BUYING DECISION",
+        "footer_label": "Half Bridge Output",
+        "image": "Place_this_exact_double_burner_2026-08-26T06-10-06.png",
+        "readtime": "2 min read",
+        "title": "What Is Half Bridge Output in an Induction Cooker?",
+        "description": "Half bridge output is the high-frequency AC that drives the coil. See how frequency shapes power and low heat, and what to confirm on the spec.",
+        "excerpt": "Half bridge output is the high-frequency AC that drives the coil. See how frequency shapes power and low heat, and what to confirm on the spec.",
+        "related": ["article-half-bridge-circuit-explained", "article-igbt-half-bridge", "article-half-bridge-induction-cooker"],
+        "cta_title": "Want the output spec and low-heat test for the half-bridge models that fit your market?",
+        "cta_text": "Message Vortix on WhatsApp (+86 13790093901) or email Shirley20193@163.com - we will send the model spec and propose the right single and dual burner mix.",
+        "wa_text": "Hi Vortix Kitchen, I'm an importer. Can you send the output spec, power range and low-heat test of the half-bridge induction cooker models that fit my market?",
+        "mail_subject": "Half bridge output spec and low-heat test",
+        "mail_body": "Hi Vortix Kitchen, please send the power range, low-heat behaviour and full-load output test of the half-bridge induction cooker models suited to my market, together with the four standard safety protections; final output figures are confirmed on the model spec and quote.",
+        "body": """<p>On spec sheets and buyers' questions, "half bridge output" is often left unexplained. Here is what it means in plain terms and why it matters when you choose a range.</p>
+<h2>What is the output of a half bridge?</h2>
+<p>Two IGBTs alternate between the supply rail and the return, feeding a high-frequency alternating current into the LC resonant tank. That AC current is the output; it creates the changing magnetic field that heats the pan directly, not the glass.</p>
+<h2>How does the output control power?</h2>
+<p>Power is set by shifting the switching frequency relative to the tank's resonance, rather than simply turning the cooker on and off. Because the output changes continuously, low heat stays low for porridge and stews instead of surging in pulses. The same smooth control lets a dual-hob model keep both burners at rated wattage.</p>
+<h2>What should importers confirm?</h2>
+<p>Ask for the model's power range, low-heat behaviour and full-load output test, then lock the four standard safety protections on your quote. Exact output figures come on the model spec, not on a generic topology description.</p>""",
+        "faq": [
+            ("What is half bridge output in an induction cooker?", "It is the high-frequency alternating current that two alternating IGBTs feed into the resonant tank, creating the magnetic field that heats the pan."),
+            ("Is half bridge output the same as on-off power control?", "No. Power is adjusted by shifting switching frequency, so the output changes continuously and low heat holds steady instead of cycling."),
+            ("What should I ask a supplier before ordering?", "Ask for the exact model's power range, low-heat behaviour and full-load output test, plus our four standard safety protections; final figures are confirmed on the model spec and quote."),
         ],
     },
 ]
