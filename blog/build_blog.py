@@ -19,8 +19,8 @@ ROOT = os.path.dirname(HERE)
 
 WA_NUMBER = "8613790093901"
 EMAIL = "Shirley20193@163.com"
-DATE_ISO = "2026-12-29"
-DATE_HUMAN = "Dec 29, 2026"
+DATE_ISO = "2027-01-02"
+DATE_HUMAN = "Jan 2, 2027"
 
 # Series order used on the blog index.
 SERIES = [
@@ -1450,6 +1450,35 @@ ARTICLES = [
             ("What is half bridge output in an induction cooker?", "It is the high-frequency alternating current that two alternating IGBTs feed into the resonant tank, creating the magnetic field that heats the pan."),
             ("Is half bridge output the same as on-off power control?", "No. Power is adjusted by shifting switching frequency, so the output changes continuously and low heat holds steady instead of cycling."),
             ("What should I ask a supplier before ordering?", "Ask for the exact model's power range, low-heat behaviour and full-load output test, plus our four standard safety protections; final figures are confirmed on the model spec and quote."),
+        ],
+    },
+    {
+        "slug": "article-infrared-temperature-control",
+        "series": "buying",
+        "cat": "BUYING DECISION",
+        "footer_label": "Infrared Heat Control",
+        "image": "page7_img2.jpeg",
+        "readtime": "2 min read",
+        "title": "How Infrared Ceramic Cookers Control Heat for Slow Cooking",
+        "description": "A heated ceramic plate holds an even simmer for soups and stews. See how thermal inertia suits slow cooking and what to ask before ordering.",
+        "excerpt": "A heated ceramic plate holds an even simmer for soups and stews. See how thermal inertia suits slow cooking and what to ask before ordering.",
+        "related": ["article-infrared-cooker-technology", "article-temperature-control-sensor", "article-induction-heating-temperature-control"],
+        "cta_title": "Want the heating-plate spec and simmer test for the infrared model you are considering?",
+        "cta_text": "Message Vortix on WhatsApp (+86 13790093901) or email Shirley20193@163.com - we will send the spec and help you choose the right cooker for your market.",
+        "wa_text": "Hi Vortix Kitchen, I'm an importer. Can you send the heating-plate spec, control method and simmer test of the infrared ceramic cooker models suited to my market?",
+        "mail_subject": "Infrared ceramic cooker heating-plate spec and simmer test",
+        "mail_body": "Hi Vortix Kitchen, please send the heating-plate spec, control method and simmer or warm-hold test of the infrared ceramic cooker models suited to my market; exact power and temperature figures confirmed on the model spec and quote.",
+        "body": """<p>An infrared ceramic cooker does not need a magnetic pan. It heats a ceramic plate that radiates warmth into the cookware, and its thermal inertia makes temperature changes more gradual. That is why it suits slow cooking as well as fast household use.</p>
+<h2>How does an infrared cooker control heat?</h2>
+<p>An electric element warms the ceramic plate, and temperature feedback adjusts the heating power. Because the plate stores heat, it cools and warms more slowly than a thin coil. The result is a gentler change at the pan instead of a sudden jump.</p>
+<h2>Why does that suit slow cooking?</h2>
+<p>Soups, stews, porridge and keeping food warm all benefit from steady radiant heat. Infrared also takes clay pots, glass dishes and round-bottom woks that induction cannot heat. Give dealers one line: "steady radiant heat for slow cooking, with any pot your customer already owns."</p>
+<h2>What should you ask before ordering?</h2>
+<p>Ask for the heating-plate spec, the control method and the simmer or warm-hold test of the model you choose. Vortix supplies infrared ceramic cookers with custom controls, logo and packaging; exact power and temperature figures are confirmed on the quote.</p>""",
+        "faq": [
+            ("Does an infrared cooker need a magnetic pan?", "No. It heats a ceramic plate that radiates into the pan, so it works with clay, glass, aluminium and round-bottom cookware."),
+            ("Why is infrared good for slow cooking?", "The heated plate stores warmth and changes temperature gradually, which suits soups, stews and keeping food warm."),
+            ("What should I lock before ordering?", "Ask for the heating-plate spec, control method and simmer or warm-hold test, then confirm power and temperature figures on the quote."),
         ],
     },
 ]
